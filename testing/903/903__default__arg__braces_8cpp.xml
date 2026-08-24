@@ -34,7 +34,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="903_default_arg_braces.cpp" line="10" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="10" bodyend="10"/>
-        <references refid="903__default__arg__braces_8cpp_1a555464229be014abc2cc3316f85c67d7" compoundref="903__default__arg__braces_8cpp" startline="10" endline="10">print_row</references>
       </memberdef>
     </sectiondef>
     <briefdescription>

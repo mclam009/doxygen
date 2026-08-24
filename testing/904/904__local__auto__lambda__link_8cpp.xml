@@ -79,7 +79,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="904_local_auto_lambda_link.cpp" line="14" column="5" bodyfile="904_local_auto_lambda_link.cpp" bodystart="14" bodyend="14"/>
-        <references refid="904__local__auto__lambda__link_8cpp_1a3936925ae58505ed76dc9de4afb1d370" compoundref="904__local__auto__lambda__link_8cpp" startline="14" endline="14">helper</references>
       </memberdef>
       <memberdef kind="function" id="904__local__auto__lambda__link_8cpp_1a440082882be324b12a7bddc93d1b6e61" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -93,7 +92,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="904_local_auto_lambda_link.cpp" line="16" column="5" bodyfile="904_local_auto_lambda_link.cpp" bodystart="16" bodyend="21"/>
-        <references refid="904__local__auto__lambda__link_8cpp_1a440082882be324b12a7bddc93d1b6e61" compoundref="904__local__auto__lambda__link_8cpp" startline="16" endline="21">invoke_local_lambda</references>
       </memberdef>
       <memberdef kind="function" id="904__local__auto__lambda__link_8cpp_1a1950d9ab501311e860ec1447f177a19f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -108,7 +106,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="904_local_auto_lambda_link.cpp" line="24" column="5" bodyfile="904_local_auto_lambda_link.cpp" bodystart="24" bodyend="27"/>
-        <references refid="904__local__auto__lambda__link_8cpp_1a1950d9ab501311e860ec1447f177a19f" compoundref="904__local__auto__lambda__link_8cpp" startline="24" endline="27">call_helper</references>
         <references refid="904__local__auto__lambda__link_8cpp_1a3936925ae58505ed76dc9de4afb1d370" compoundref="904__local__auto__lambda__link_8cpp" startline="14" endline="14">helper</references>
       </memberdef>
       <memberdef kind="function" id="904__local__auto__lambda__link_8cpp_1a671da31ed6f4f67dd6542f50e1b8daaf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
@@ -128,7 +125,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="904_local_auto_lambda_link.cpp" line="83" column="6" bodyfile="904_local_auto_lambda_link.cpp" bodystart="83" bodyend="83"/>
-        <references refid="904__local__auto__lambda__link_8cpp_1a671da31ed6f4f67dd6542f50e1b8daaf" compoundref="904__local__auto__lambda__link_8cpp" startline="83" endline="83">run_callback</references>
       </memberdef>
       <memberdef kind="function" id="904__local__auto__lambda__link_8cpp_1adc73621ae0a790daf7862b87a9ee5cfa" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -144,7 +140,6 @@
         </inbodydescription>
         <location file="904_local_auto_lambda_link.cpp" line="87" column="5" bodyfile="904_local_auto_lambda_link.cpp" bodystart="87" bodyend="87"/>
         <references refid="904__local__auto__lambda__link_8cpp_1a21d60ca957cbe2bfb05d34111c08dbe1" compoundref="904__local__auto__lambda__link_8cpp" startline="85" endline="85">doubled</references>
-        <references refid="904__local__auto__lambda__link_8cpp_1adc73621ae0a790daf7862b87a9ee5cfa" compoundref="904__local__auto__lambda__link_8cpp" startline="87" endline="87">four</references>
       </memberdef>
       <memberdef kind="function" id="904__local__auto__lambda__link_8cpp_1a93fd737ed56b96e09278e04181c7945e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -159,7 +154,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="904_local_auto_lambda_link.cpp" line="94" column="5" bodyfile="904_local_auto_lambda_link.cpp" bodystart="94" bodyend="94"/>
-        <references refid="904__local__auto__lambda__link_8cpp_1a93fd737ed56b96e09278e04181c7945e" compoundref="904__local__auto__lambda__link_8cpp" startline="94" endline="94">nine</references>
         <references refid="namespaceanonymous__namespace_02904__local__auto__lambda__link_8cpp_03_1a4e1314f5ce36045410292ea1b39df40e" compoundref="904__local__auto__lambda__link_8cpp" startline="91" endline="91">anonymous_namespace{904_local_auto_lambda_link.cpp}::tripled</references>
       </memberdef>
     </sectiondef>

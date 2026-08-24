@@ -33,7 +33,6 @@
         </inbodydescription>
         <location file="more_905_second_import.cpp" line="5" column="5" bodyfile="more_905_second_import.cpp" bodystart="5" bodyend="8"/>
         <references refid="namespacemixed_1a413682022b9e4ebc4ee850718b20e4d0" compoundref="more__905__measure_8hpp" startline="6" endline="9">mixed::measure</references>
-        <references refid="more__905__second__import_8cpp_1a40318339db070d0e6ee6bf5ee8ddf87d" compoundref="more__905__second__import_8cpp" startline="5" endline="8">second_import</references>
       </memberdef>
       <memberdef kind="function" id="more__905__second__import_8cpp_1a413682022b9e4ebc4ee850718b20e4d0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>int</type>

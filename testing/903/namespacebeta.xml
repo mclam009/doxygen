@@ -40,7 +40,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="903_default_arg_braces.cpp" line="15" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="15" bodyend="15"/>
-        <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
       </memberdef>
       <memberdef kind="function" id="namespacebeta_1a8ec54ea4eb748c495692ec71c06adc88" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -60,7 +59,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="903_default_arg_braces.cpp" line="18" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="18" bodyend="20"/>
-        <references refid="namespacebeta_1a8ec54ea4eb748c495692ec71c06adc88" compoundref="903__default__arg__braces_8cpp" startline="18" endline="20">plain</references>
         <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
       </memberdef>
       <memberdef kind="function" id="namespacebeta_1aaceb4f8fa8f1f8c4ab9600aa643e9a2e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -83,7 +81,6 @@
         </inbodydescription>
         <location file="903_default_arg_braces.cpp" line="23" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="23" bodyend="25"/>
         <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
-        <references refid="namespacebeta_1aaceb4f8fa8f1f8c4ab9600aa643e9a2e" compoundref="903__default__arg__braces_8cpp" startline="23" endline="25">report</references>
       </memberdef>
       <memberdef kind="function" id="namespacebeta_1a326775e05c1496daabf34e4df0ac80f7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -105,7 +102,6 @@
         </inbodydescription>
         <location file="903_default_arg_braces.cpp" line="28" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="28" bodyend="30"/>
         <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
-        <references refid="namespacebeta_1a326775e05c1496daabf34e4df0ac80f7" compoundref="903__default__arg__braces_8cpp" startline="28" endline="30">report_typed</references>
       </memberdef>
       <memberdef kind="function" id="namespacebeta_1aee91e317358066b4d455f3af3b814df6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -128,7 +124,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="903_default_arg_braces.cpp" line="39" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="39" bodyend="41"/>
-        <references refid="namespacebeta_1aee91e317358066b4d455f3af3b814df6" compoundref="903__default__arg__braces_8cpp" startline="39" endline="41">nested</references>
         <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
       </memberdef>
       <memberdef kind="function" id="namespacebeta_1a446f11b1b05bab8b8391999fcc0ee3a3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
@@ -151,7 +146,6 @@
         </inbodydescription>
         <location file="903_default_arg_braces.cpp" line="44" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="44" bodyend="46"/>
         <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
-        <references refid="namespacebeta_1a446f11b1b05bab8b8391999fcc0ee3a3" compoundref="903__default__arg__braces_8cpp" startline="44" endline="46">with_callback</references>
       </memberdef>
       <memberdef kind="function" id="namespacebeta_1a483f7c5ee606863fefb3e55fdb62f058" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -175,7 +169,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="903_default_arg_braces.cpp" line="49" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="49" bodyend="49"/>
-        <references refid="namespacebeta_1a483f7c5ee606863fefb3e55fdb62f058" compoundref="903__default__arg__braces_8cpp" startline="49" endline="49">add</references>
       </memberdef>
     </sectiondef>
     <briefdescription>

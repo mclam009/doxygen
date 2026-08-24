@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="" xml:lang="en-US">
+  <compounddef id="907__unqualified__call__scope_8cpp" kind="file" language="C++">
+    <compoundname>907_unqualified_call_scope.cpp</compoundname>
+    <innerclass refid="struct_box" prot="public">Box</innerclass>
+    <innerclass refid="class_builder" prot="public">Builder</innerclass>
+    <innernamespace refid="namespacebeta">beta</innernamespace>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="907__unqualified__call__scope_8cpp_1a589cb2af27d6b45f9955e8a577c8d0a2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void without_colon</definition>
+        <argsstring>()</argsstring>
+        <name>without_colon</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Without a colon. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="907_unqualified_call_scope.cpp" line="11" column="6" bodyfile="907_unqualified_call_scope.cpp" bodystart="11" bodyend="13"/>
+        <referencedby refid="907__unqualified__call__scope_8cpp_1ac0d66d1685fc398990584f075037e316" compoundref="907__unqualified__call__scope_8cpp" startline="21" endline="26">caller</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="907__unqualified__call__scope_8cpp_1adf6f42a1ab220206be38b01479ff7bd4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void with_colon</definition>
+        <argsstring>()</argsstring>
+        <name>with_colon</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>With a colon. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="907_unqualified_call_scope.cpp" line="16" column="6" bodyfile="907_unqualified_call_scope.cpp" bodystart="16" bodyend="18"/>
+        <referencedby refid="907__unqualified__call__scope_8cpp_1ac0d66d1685fc398990584f075037e316" compoundref="907__unqualified__call__scope_8cpp" startline="21" endline="26">caller</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="907__unqualified__call__scope_8cpp_1ac0d66d1685fc398990584f075037e316" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int caller</definition>
+        <argsstring>()</argsstring>
+        <name>caller</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Calls both. <simplesect kind="return"><para>0. </para></simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="907_unqualified_call_scope.cpp" line="21" column="5" bodyfile="907_unqualified_call_scope.cpp" bodystart="21" bodyend="26"/>
+        <references refid="907__unqualified__call__scope_8cpp_1adf6f42a1ab220206be38b01479ff7bd4" compoundref="907__unqualified__call__scope_8cpp" startline="16" endline="18">with_colon</references>
+        <references refid="907__unqualified__call__scope_8cpp_1a589cb2af27d6b45f9955e8a577c8d0a2" compoundref="907__unqualified__call__scope_8cpp" startline="11" endline="13">without_colon</references>
+      </memberdef>
+      <memberdef kind="function" id="907__unqualified__call__scope_8cpp_1af4b57d21919c42d55af03391f91a1c08" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int size</definition>
+        <argsstring>()</argsstring>
+        <name>size</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function with the name of a member of <ref refid="struct_box" kindref="compound">Box</ref>. <simplesect kind="return"><para>0. </para></simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="907_unqualified_call_scope.cpp" line="29" column="12" bodyfile="907_unqualified_call_scope.cpp" bodystart="29" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="function" id="907__unqualified__call__scope_8cpp_1a22905536c07669d26a089c26e5e763a7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void print_row</definition>
+        <argsstring>(int v)</argsstring>
+        <name>print_row</name>
+        <param>
+          <type>int</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function with the name of a function in beta. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="907_unqualified_call_scope.cpp" line="31" column="13" bodyfile="907_unqualified_call_scope.cpp" bodystart="31" bodyend="31"/>
+      </memberdef>
+      <memberdef kind="function" id="907__unqualified__call__scope_8cpp_1a7740c7ab195c03ac140f1f75f633470f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void build</definition>
+        <argsstring>()</argsstring>
+        <name>build</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Builds and runs. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="907_unqualified_call_scope.cpp" line="65" column="13" bodyfile="907_unqualified_call_scope.cpp" bodystart="65" bodyend="65"/>
+        <references refid="class_builder_1a84bbc491e7e07a4b2923ac3b1c8543f6" compoundref="907__unqualified__call__scope_8cpp" startline="57" endline="57">Builder::name</references>
+        <references refid="class_builder_1a8555477cb232af67f9aade9418f55fdb" compoundref="907__unqualified__call__scope_8cpp" startline="61" endline="61">Builder::run</references>
+        <references refid="class_builder_1a5668a71567cf9d698ab5327e8a7fc8ff" compoundref="907__unqualified__call__scope_8cpp" startline="59" endline="59">Builder::threads</references>
+      </memberdef>
+      <memberdef kind="function" id="907__unqualified__call__scope_8cpp_1aa11d364689f267e732a90b685887fe79" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void build_undocumented</definition>
+        <argsstring>()</argsstring>
+        <name>build_undocumented</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="907_unqualified_call_scope.cpp" line="66" column="13" bodyfile="907_unqualified_call_scope.cpp" bodystart="66" bodyend="70"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+      <codeline lineno="1">
+        <highlight class="comment">//<sp/>objective:<sp/>an<sp/>unqualified<sp/>call<sp/>is<sp/>looked<sp/>up<sp/>in<sp/>the<sp/>scope<sp/>of<sp/>the<sp/>code:<sp/>a<sp/>function<sp/>does<sp/>not<sp/>reference<sp/>itself,<sp/>a<sp/>call<sp/>in<sp/>an<sp/>undocumented<sp/>member<sp/>or<sp/>function<sp/>links<sp/>to<sp/>its<sp/>class's<sp/>or<sp/>namespace's<sp/>function<sp/>rather<sp/>than<sp/>a<sp/>global<sp/>one,<sp/>and<sp/>a<sp/>member<sp/>chain<sp/>on<sp/>a<sp/>temporary<sp/>links;<sp/>as<sp/>in<sp/>1.18.0,<sp/>Builder's<sp/>name<sp/>at<sp/>its<sp/>head<sp/>and<sp/>as<sp/>a<sp/>return<sp/>type<sp/>links<sp/>to<sp/>its<sp/>documented<sp/>constructor,<sp/>and<sp/>build()<sp/>does<sp/>not<sp/>reference<sp/>the<sp/>constructor</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="2">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>check:<sp/>907__unqualified__call__scope_8cpp.xml</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="3">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>SOURCE_BROWSER=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="4">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>REFERENCES_RELATION=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="5">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>REFERENCED_BY_RELATION=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="6">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>XML_PROGRAMLISTING=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="7">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>WARN_IF_UNDOCUMENTED=NO</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="9">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="11" refid="907__unqualified__call__scope_8cpp_1a589cb2af27d6b45f9955e8a577c8d0a2" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="907__unqualified__call__scope_8cpp_1a589cb2af27d6b45f9955e8a577c8d0a2" kindref="member">without_colon</ref>()</highlight>
+      </codeline>
+      <codeline lineno="12">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="13">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="14">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="16" refid="907__unqualified__call__scope_8cpp_1adf6f42a1ab220206be38b01479ff7bd4" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="907__unqualified__call__scope_8cpp_1adf6f42a1ab220206be38b01479ff7bd4" kindref="member">with_colon</ref>()</highlight>
+      </codeline>
+      <codeline lineno="17">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="18">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="19">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="21" refid="907__unqualified__call__scope_8cpp_1ac0d66d1685fc398990584f075037e316" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="907__unqualified__call__scope_8cpp_1ac0d66d1685fc398990584f075037e316" kindref="member">caller</ref>()</highlight>
+      </codeline>
+      <codeline lineno="22">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="23">
+        <highlight class="normal"><sp/><sp/><ref refid="907__unqualified__call__scope_8cpp_1a589cb2af27d6b45f9955e8a577c8d0a2" kindref="member">without_colon</ref>();</highlight>
+      </codeline>
+      <codeline lineno="24">
+        <highlight class="normal"><sp/><sp/><ref refid="907__unqualified__call__scope_8cpp_1adf6f42a1ab220206be38b01479ff7bd4" kindref="member">with_colon</ref>();</highlight>
+      </codeline>
+      <codeline lineno="25">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>0;</highlight>
+      </codeline>
+      <codeline lineno="26">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="27">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="29" refid="907__unqualified__call__scope_8cpp_1af4b57d21919c42d55af03391f91a1c08" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="907__unqualified__call__scope_8cpp_1af4b57d21919c42d55af03391f91a1c08" kindref="member">size</ref>()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>0;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="31" refid="907__unqualified__call__scope_8cpp_1a22905536c07669d26a089c26e5e763a7" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="907__unqualified__call__scope_8cpp_1a22905536c07669d26a089c26e5e763a7" kindref="member">print_row</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>v)<sp/>{<sp/>(void)v;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="32">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="34" refid="struct_box" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_box" kindref="compound">Box</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="36" refid="struct_box_1af458ed0e9b9a649343ba00f4c23f8416" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_box_1af458ed0e9b9a649343ba00f4c23f8416" kindref="member">size</ref>()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>1;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="38" refid="struct_box_1aa27edb5524a77defae397e68596411a2" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_box_1aa27edb5524a77defae397e68596411a2" kindref="member">twice</ref>()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>2<sp/>*<sp/><ref refid="struct_box_1af458ed0e9b9a649343ba00f4c23f8416" kindref="member">size</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="39">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>thrice()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>3<sp/>*<sp/><ref refid="struct_box_1af458ed0e9b9a649343ba00f4c23f8416" kindref="member">size</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="40">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="41">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="43" refid="namespacebeta" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespacebeta" kindref="compound">beta</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="45" refid="namespacebeta_1acef63a691767d154bc91ba2ccff88c9e" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1acef63a691767d154bc91ba2ccff88c9e" kindref="member">print_row</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>v)<sp/>{<sp/>(void)v;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="47" refid="namespacebeta_1aca9fc6b7cb4fc5c0f478a5d0670ef443" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1aca9fc6b7cb4fc5c0f478a5d0670ef443" kindref="member">documented</ref>()<sp/>{<sp/><ref refid="namespacebeta_1acef63a691767d154bc91ba2ccff88c9e" kindref="member">print_row</ref>(1);<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="48">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>undocumented_after()<sp/>{<sp/><ref refid="namespacebeta_1acef63a691767d154bc91ba2ccff88c9e" kindref="member">print_row</ref>(2);<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="49">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="50">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="52" refid="class_builder" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">class<sp/></highlight>
+        <highlight class="normal"><ref refid="class_builder_1af8e018e77879c6136e6dabbd5eab0634" kindref="member">Builder</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="53">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">public</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="55" refid="class_builder_1af8e018e77879c6136e6dabbd5eab0634" refkind="member">
+        <highlight class="normal"><sp/><sp/><ref refid="class_builder_1af8e018e77879c6136e6dabbd5eab0634" kindref="member">Builder</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="57" refid="class_builder_1a84bbc491e7e07a4b2923ac3b1c8543f6" refkind="member">
+        <highlight class="normal"><sp/><sp/><ref refid="class_builder_1af8e018e77879c6136e6dabbd5eab0634" kindref="member">Builder</ref><sp/>&amp;<ref refid="class_builder_1a84bbc491e7e07a4b2923ac3b1c8543f6" kindref="member">name</ref>(</highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">char</highlight>
+        <highlight class="normal"><sp/>*n)<sp/>{<sp/>(void)n;<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>*</highlight>
+        <highlight class="keyword">this</highlight>
+        <highlight class="normal">;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="59" refid="class_builder_1a5668a71567cf9d698ab5327e8a7fc8ff" refkind="member">
+        <highlight class="normal"><sp/><sp/><ref refid="class_builder_1af8e018e77879c6136e6dabbd5eab0634" kindref="member">Builder</ref><sp/>&amp;<ref refid="class_builder_1a5668a71567cf9d698ab5327e8a7fc8ff" kindref="member">threads</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>n)<sp/>{<sp/>(void)n;<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>*</highlight>
+        <highlight class="keyword">this</highlight>
+        <highlight class="normal">;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="61" refid="class_builder_1a8555477cb232af67f9aade9418f55fdb" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="class_builder_1a8555477cb232af67f9aade9418f55fdb" kindref="member">run</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="62">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="63">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="65" refid="907__unqualified__call__scope_8cpp_1a7740c7ab195c03ac140f1f75f633470f" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="907__unqualified__call__scope_8cpp_1a7740c7ab195c03ac140f1f75f633470f" kindref="member">build</ref>()<sp/>{<sp/><ref refid="class_builder" kindref="compound">Builder</ref>().<ref refid="class_builder_1a84bbc491e7e07a4b2923ac3b1c8543f6" kindref="member">name</ref>(</highlight>
+        <highlight class="stringliteral">"x"</highlight>
+        <highlight class="normal">).<ref refid="class_builder_1a5668a71567cf9d698ab5327e8a7fc8ff" kindref="member">threads</ref>(2).<ref refid="class_builder_1a8555477cb232af67f9aade9418f55fdb" kindref="member">run</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="66">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>build_undocumented()<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="67">
+        <highlight class="normal"><sp/><sp/><ref refid="class_builder" kindref="compound">Builder</ref>().<ref refid="class_builder_1a84bbc491e7e07a4b2923ac3b1c8543f6" kindref="member">name</ref>(</highlight>
+        <highlight class="stringliteral">"y"</highlight>
+        <highlight class="normal">)</highlight>
+      </codeline>
+      <codeline lineno="68">
+        <highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>.<ref refid="class_builder_1a5668a71567cf9d698ab5327e8a7fc8ff" kindref="member">threads</ref>(4)</highlight>
+      </codeline>
+      <codeline lineno="69">
+        <highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/>.<ref refid="class_builder_1a8555477cb232af67f9aade9418f55fdb" kindref="member">run</ref>();</highlight>
+      </codeline>
+      <codeline lineno="70">
+        <highlight class="normal">}</highlight>
+      </codeline>
+    </programlisting>
+    <location file="907_unqualified_call_scope.cpp"/>
+  </compounddef>
+</doxygen>

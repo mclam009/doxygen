@@ -43,7 +43,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="906_local_auto_scope_end.cpp" line="12" column="5" bodyfile="906_local_auto_scope_end.cpp" bodystart="12" bodyend="12"/>
-        <references refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" compoundref="906__local__auto__scope__end_8cpp" startline="12" endline="12">measure</references>
       </memberdef>
       <memberdef kind="function" id="906__local__auto__scope__end_8cpp_1aa0799097fb0996415ab662e1dd046369" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -80,7 +79,6 @@
         </inbodydescription>
         <location file="906_local_auto_scope_end.cpp" line="21" column="5" bodyfile="906_local_auto_scope_end.cpp" bodystart="21" bodyend="21"/>
         <references refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" compoundref="906__local__auto__scope__end_8cpp" startline="12" endline="12">measure</references>
-        <references refid="906__local__auto__scope__end_8cpp_1acfcddd694d91662e64bd3bc5db88a9d7" compoundref="906__local__auto__scope__end_8cpp" startline="21" endline="21">real</references>
       </memberdef>
       <memberdef kind="function" id="906__local__auto__scope__end_8cpp_1af3ed3a6cce38712ad345718ab0ae454c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>

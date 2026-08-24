@@ -16,7 +16,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="more_901_b.cpp" line="4" column="12" bodyfile="more_901_b.cpp" bodystart="4" bodyend="7"/>
-        <references refid="more__901__b_8cpp_1a0c69730ccda17617b0025b4107dd65ac" compoundref="more__901__b_8cpp" startline="4" endline="7">helper</references>
       </memberdef>
       <memberdef kind="function" id="more__901__b_8cpp_1aed5657208944fe098e4e5f3380e0a1f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -32,7 +31,6 @@
         </inbodydescription>
         <location file="more_901_b.cpp" line="10" column="5" bodyfile="more_901_b.cpp" bodystart="10" bodyend="13"/>
         <references refid="more__901__b_8cpp_1a0c69730ccda17617b0025b4107dd65ac" compoundref="more__901__b_8cpp" startline="4" endline="7">helper</references>
-        <references refid="more__901__b_8cpp_1aed5657208944fe098e4e5f3380e0a1f9" compoundref="more__901__b_8cpp" startline="10" endline="13">second</references>
       </memberdef>
     </sectiondef>
     <briefdescription>

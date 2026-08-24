@@ -3495,7 +3495,7 @@ static void generateFunctionLink(yyscan_t yyscanner,OutputCodeList &ol,const DSt
     addToSearchIndex(yyscanner,funcName);
     goto exit;
   }
-  if (i>0)
+  if (i!=DString::npos && i>0)
   {
     funcScope=locFunc.left(i);
     locFunc=locFunc.mid(i+len).stripWhiteSpace();

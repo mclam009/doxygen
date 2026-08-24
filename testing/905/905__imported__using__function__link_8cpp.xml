@@ -32,7 +32,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="905_imported_using_function_link.cpp" line="17" column="5" bodyfile="905_imported_using_function_link.cpp" bodystart="17" bodyend="20"/>
-        <references refid="905__imported__using__function__link_8cpp_1adea46d29b9b45bd4f11846ee09d5bc71" compoundref="905__imported__using__function__link_8cpp" startline="17" endline="20">first_import</references>
         <references refid="namespacemixed_1a413682022b9e4ebc4ee850718b20e4d0" compoundref="more__905__measure_8hpp" startline="6" endline="9">mixed::measure</references>
       </memberdef>
       <memberdef kind="function" id="905__imported__using__function__link_8cpp_1a413682022b9e4ebc4ee850718b20e4d0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">

@@ -16,7 +16,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="901_static_code_link.cpp" line="10" column="12" bodyfile="901_static_code_link.cpp" bodystart="10" bodyend="13"/>
-        <references refid="901__static__code__link_8cpp_1a0c69730ccda17617b0025b4107dd65ac" compoundref="901__static__code__link_8cpp" startline="10" endline="13">helper</references>
       </memberdef>
       <memberdef kind="function" id="901__static__code__link_8cpp_1abce8a7cb40c4f00b840aee51c90b6781" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>int</type>
@@ -31,7 +30,6 @@
         <inbodydescription>
         </inbodydescription>
         <location file="901_static_code_link.cpp" line="16" column="5" bodyfile="901_static_code_link.cpp" bodystart="16" bodyend="19"/>
-        <references refid="901__static__code__link_8cpp_1abce8a7cb40c4f00b840aee51c90b6781" compoundref="901__static__code__link_8cpp" startline="16" endline="19">first</references>
         <references refid="901__static__code__link_8cpp_1a0c69730ccda17617b0025b4107dd65ac" compoundref="901__static__code__link_8cpp" startline="10" endline="13">helper</references>
       </memberdef>
     </sectiondef>
