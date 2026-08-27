@@ -29,10 +29,10 @@
         </inbodydescription>
         <location file="904_local_auto_lambda_link.cpp" line="31" column="13" bodyfile="904_local_auto_lambda_link.cpp" bodystart="31" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="typedef" id="904__local__auto__lambda__link_8cpp_1a5dc609b9ec9db12a1d8d9d8ba6fbef95" prot="public" static="no">
-        <type><ref refid="904__local__auto__lambda__link_8cpp_1a3806fb2027d9a316d8ca8d9b8b8eb96f" kindref="member">status_t</ref>(*)</type>
-        <definition>typedef status_t(*) query_fn(int)</definition>
-        <argsstring>(int)</argsstring>
+      <memberdef kind="typedef" id="904__local__auto__lambda__link_8cpp_1ae46ea1cc310cc8ad922bf2c6a0ec46e3" prot="public" static="no">
+        <type><ref refid="904__local__auto__lambda__link_8cpp_1a3806fb2027d9a316d8ca8d9b8b8eb96f" kindref="member">status_t</ref>(*</type>
+        <definition>typedef status_t(* query_fn) (int)</definition>
+        <argsstring>)(int)</argsstring>
         <name>query_fn</name>
         <briefdescription>
         </briefdescription>
@@ -316,10 +316,10 @@
         <highlight class="keywordtype">int</highlight>
         <highlight class="normal"><sp/><ref refid="904__local__auto__lambda__link_8cpp_1a3806fb2027d9a316d8ca8d9b8b8eb96f" kindref="member">status_t</ref>;</highlight>
       </codeline>
-      <codeline lineno="33" refid="904__local__auto__lambda__link_8cpp_1a5dc609b9ec9db12a1d8d9d8ba6fbef95" refkind="member">
+      <codeline lineno="33" refid="904__local__auto__lambda__link_8cpp_1ae46ea1cc310cc8ad922bf2c6a0ec46e3" refkind="member">
         <highlight class="normal"/>
         <highlight class="keyword">typedef</highlight>
-        <highlight class="normal"><sp/><ref refid="904__local__auto__lambda__link_8cpp_1a3806fb2027d9a316d8ca8d9b8b8eb96f" kindref="member">status_t</ref><sp/>(*<ref refid="904__local__auto__lambda__link_8cpp_1a5dc609b9ec9db12a1d8d9d8ba6fbef95" kindref="member">query_fn</ref>)(int);</highlight>
+        <highlight class="normal"><sp/><ref refid="904__local__auto__lambda__link_8cpp_1a3806fb2027d9a316d8ca8d9b8b8eb96f" kindref="member">status_t</ref><sp/>(*<ref refid="904__local__auto__lambda__link_8cpp_1ae46ea1cc310cc8ad922bf2c6a0ec46e3" kindref="member">query_fn</ref>)(int);</highlight>
       </codeline>
       <codeline lineno="34">
         <highlight class="normal">}</highlight>
