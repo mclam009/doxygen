@@ -77,6 +77,7 @@ typedef yyguts_t *yyscan_t;
 #define CLASSBLOCK 1
 #define SCOPEBLOCK 2
 #define INNERBLOCK 3
+#define ANONBLOCK  4 // the body of an anonymous namespace, class, struct or union: declarations, not a block of code
 
 // context for an Objective-C method call
 struct ObjCCallCtx
@@ -125,6 +126,13 @@ struct codeYY_state
   DString       realScope;
   std::stack<int> scopeStack;      //!< 1 if bracket starts a scope,
                                    //   2 for internal blocks
+  struct AutoLocal
+  {
+    size_t  blockDepth; //!< the depth of scopeStack in its block: it ends with the block
+    size_t  varDepth;   //!< the depth of theVarContext where it was declared (see setCallContextForVar)
+    DString name;
+  };
+  std::vector<AutoLocal> autoLocals; //!< the local auto variables in scope (see findAutoLocal)
   int           anchorCount = 0;
   std::unique_ptr<FileDef> exampleFileDef;
   const FileDef *     sourceFileDef = nullptr;
@@ -166,6 +174,7 @@ struct codeYY_state
   std::vector<int>  scopeNameLengthStack;
 
   int           isPrefixedWithThis = false;
+  bool          memberOfThis = false; // the next name follows this-> (or this.); the next link it gets clears it
   const Definition *searchCtx = nullptr;
   bool          collectXRefs = false;
 
@@ -221,6 +230,7 @@ static void addUsingDirective(yyscan_t yyscanner,const DString &name);
 static void setParameterList(yyscan_t yyscanner,const MemberDef *md);
 static const ClassDef *stripClassName(yyscan_t yyscanner,const DString &s,const Definition *d);
 static const MemberDef *setCallContextForVar(yyscan_t yyscanner,const DString &name);
+static const codeYY_state::AutoLocal *findAutoLocal(yyscan_t yyscanner,const DString &name);
 static void updateCallContextForSmartPointer(yyscan_t yyscanner);
 static bool getLinkInScope(yyscan_t yyscanner,const DString &c,  // scope
                            const DString &m,  // member
@@ -253,6 +263,7 @@ static int yyread(yyscan_t yyscanner,char *buf,int max_size);
 static void addVariable(yyscan_t yyscanner,DString type,DString name);
 static bool startsWithKeyword(const DString &str,const DString &kw);
 static void endCodeFold(yyscan_t yyscanner);
+static void endClassName(yyscan_t yyscanner);
 
 /* -----------------------------------------------------------------
  */
@@ -405,6 +416,15 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                           endFontClass(yyscanner);
                                         }
 <Body>("partial"{B}+)?("class"|"struct"|"union"|"namespace"|"interface"){B}+ {
+                                          startFontClass(yyscanner,"keyword");
+                                          codifyLines(yyscanner,yytext);
+                                          endFontClass(yyscanner);
+                                          if (!yyextra->insideTemplate)
+                                            BEGIN( ClassName );
+                                        }
+<Body>"namespace"/("\r"?"\n"{BN}*)?"{"    { // an anonymous namespace whose '{' follows at once or on a later line
+                                          // (no blank after the keyword: see the rule above); its body is no block
+                                          // of code
                                           startFontClass(yyscanner,"keyword");
                                           codifyLines(yyscanner,yytext);
                                           endFontClass(yyscanner);
@@ -577,6 +597,11 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                           {
                                             int scope = yyextra->scopeStack.top();
                                             yyextra->scopeStack.pop();
+                                            while (!yyextra->autoLocals.empty() &&
+                                                   yyextra->autoLocals.back().blockDepth>yyextra->scopeStack.size())
+                                            { // the block of these local auto variables has ended
+                                              yyextra->autoLocals.pop_back();
+                                            }
                                             DBG_CTX((stderr,"** scope stack pop SCOPEBLOCK=%d\n",scope==SCOPEBLOCK));
                                             if (scope==SCOPEBLOCK || scope==CLASSBLOCK)
                                             {
@@ -617,6 +642,11 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                             {
                                               int scope = yyextra->scopeStack.top();
                                               yyextra->scopeStack.pop();
+                                              while (!yyextra->autoLocals.empty() &&
+                                                     yyextra->autoLocals.back().blockDepth>yyextra->scopeStack.size())
+                                              { // the block of these local auto variables has ended
+                                                yyextra->autoLocals.pop_back();
+                                              }
                                               DBG_CTX((stderr,"** scope stack pop SCOPEBLOCK=%d\n",scope==SCOPEBLOCK));
                                               if (scope==SCOPEBLOCK || scope==CLASSBLOCK)
                                               {
@@ -646,6 +676,7 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                           {
                                             yyextra->code->codify(yytext);
                                             yyextra->searchingForBody=false;
+                                            endClassName(yyscanner);
                                             BEGIN( Body );
                                           }
                                         }
@@ -653,6 +684,7 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                           yyextra->type=yyextra->curClassName;
                                           yyextra->name.clear();
                                           yyextra->code->codify(yytext);
+                                          endClassName(yyscanner);
                                           BEGIN( Body ); // variable of type struct *
                                         }
 <ClassName>"__declspec"{B}*"("{B}*{ID}{B}*")"   {
@@ -727,6 +759,7 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                         }
 <ClassVar>"="                           {
                                           unput(*yytext);
+                                          endClassName(yyscanner);
                                           BEGIN( Body );
                                         }
 <ClassVar>("extends"|"implements")      { // Java, Slice
@@ -802,10 +835,10 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                             }
                                             //printf("yyextra->codeClassList.count()=%d\n",yyextra->codeClassList.count());
                                           }
-                                          else // not a class name -> assume inner block
+                                          else // not a class name -> an anonymous one, treated as an inner block
                                           {
-                                            DBG_CTX((stderr,"** scope stack push INNERBLOCK\n"));
-                                            yyextra->scopeStack.push(INNERBLOCK);
+                                            DBG_CTX((stderr,"** scope stack push ANONBLOCK\n"));
+                                            yyextra->scopeStack.push(ANONBLOCK);
                                           }
                                           yyextra->curClassName.clear();
                                           yyextra->curClassBases.clear();
@@ -952,8 +985,28 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                         }
 <UsingName>\n                           { codifyLines(yyscanner,yytext); BEGIN(Body); }
 <UsingName>.                            { codifyLines(yyscanner,yytext); BEGIN(Body); }
+<Body>"auto"{B}*("&"|"&&")?{B}+{ID}/{B}*"=" {
+                                          size_t nameStart=(size_t)yyleng;
+                                          while (nameStart>0 && isId(yytext[nameStart-1])) nameStart--;
+                                          DString name(yytext+nameStart);
+                                          if (name=="operator" || yyextra->scopeStack.empty() ||
+                                              (yyextra->scopeStack.top()!=INNERBLOCK && yyextra->scopeStack.top()!=SCOPEBLOCK))
+                                          { // auto operator=(...), a function, or a variable outside a block of code
+                                            // (namespace, class or file scope), which is no local: the rules below
+                                            REJECT;
+                                          }
+                                          startFontClass(yyscanner,"keyword");
+                                          codifyLines(yyscanner,"auto");
+                                          endFontClass(yyscanner);
+                                          codifyLines(yyscanner,yytext+4);
+                                          addToSearchIndex(yyscanner,name);
+                                          // a local auto variable, such as a lambda, until its block ends: see
+                                          // findAutoLocal; not in theVarContext, whose scopes can outlive the block
+                                          yyextra->autoLocals.push_back({yyextra->scopeStack.size(),yyextra->theVarContext.depth(),name});
+                                        }
 <Body,FuncCall>"$"?"this"("->"|".")     { yyextra->code->codify(yytext); // this-> for C++, this. for C#
                                           yyextra->isPrefixedWithThis = true;
+                                          yyextra->memberOfThis = true;
                                         }
 <Body>{KEYWORD}/([^a-z_A-Z0-9])         {
                                           if (yyextra->lang==SrcLangExt::Java && dstrcmp("internal",yytext) ==0) REJECT;
@@ -2196,6 +2249,19 @@ static bool startsWithKeyword(const DString &str,const DString &kw)
          (str.startsWith(kw) && !isId(str.at(kw.length()))); // match that is not a substring
 }
 
+/*! A class name that ends without a body, as in a declaration (`struct ident;`), a pointer (`struct ident *p`) or a
+ *  variable (`struct X x = ...`): forget it, or the next '{' in ClassName, such as an anonymous namespace's, takes
+ *  that class's scope. PHP keeps it: its `namespace N;` comes this way and getLink looks names up in it. */
+static void endClassName(yyscan_t yyscanner)
+{
+  struct yyguts_t *yyg = (struct yyguts_t*)yyscanner;
+  if (yyextra->lang!=SrcLangExt::PHP)
+  {
+    yyextra->curClassName.clear();
+    yyextra->curClassBases.clear();
+  }
+}
+
 static void addVariable(yyscan_t yyscanner,DString type,DString name)
 {
   struct yyguts_t *yyg = (struct yyguts_t*)yyscanner;
@@ -2688,6 +2754,18 @@ static const ClassDef *stripClassName(yyscan_t yyscanner,const DString &s,const 
   return nullptr;
 }
 
+/*! The innermost local auto variable, such as a lambda, of this name in a block of code that has not ended, or
+ *  nullptr (the rule for "auto name =" adds it to autoLocals, the '}' of its block removes it) */
+static const codeYY_state::AutoLocal *findAutoLocal(yyscan_t yyscanner,const DString &name)
+{
+  struct yyguts_t *yyg = (struct yyguts_t*)yyscanner;
+  for (auto it = yyextra->autoLocals.rbegin(); it!=yyextra->autoLocals.rend(); ++it)
+  {
+    if (it->name==name) return &*it;
+  }
+  return nullptr;
+}
+
 static const MemberDef *setCallContextForVar(yyscan_t yyscanner,const DString &name)
 {
   if (name.empty()) return nullptr;
@@ -2727,8 +2805,15 @@ static const MemberDef *setCallContextForVar(yyscan_t yyscanner,const DString &n
     }
   }
 
-  const ScopedTypeVariant *mcv = yyextra->theVarContext.findVariable(name);
-  if (mcv)
+  size_t varDepth = 0;
+  const ScopedTypeVariant *mcv = yyextra->theVarContext.findVariable(name,&varDepth);
+  const codeYY_state::AutoLocal *autoLocal = findAutoLocal(yyscanner,name);
+  if (autoLocal && (mcv==nullptr || autoLocal->varDepth>=varDepth))
+  { // a local auto variable, whose type is not known, declared in the scope of theVarContext that has the variable
+    // of its name or in one inside it: it hides that variable and the class members of its name
+    DBG_CTX((stderr,"local auto variable '%s'\n",qPrint(name)));
+  }
+  else if (mcv)
   {
     DBG_CTX((stderr,"local variable?\n"));
     if (!mcv->isDummy()) // locally found variable
@@ -2931,6 +3016,7 @@ static void generateClassOrGlobalLink(yyscan_t yyscanner,
                                       bool varOnly)
 {
   struct yyguts_t *yyg = (struct yyguts_t*)yyscanner;
+  yyextra->memberOfThis = false;
   DString scopeName=scName;
   if (!scopeName.empty() && scopeName[0]=='~') // correct for matching negated values i.s.o. destructors.
   {
@@ -3366,6 +3452,8 @@ static void generatePHPVariableLink(yyscan_t yyscanner,OutputCodeList &ol,const 
 static void generateFunctionLink(yyscan_t yyscanner,OutputCodeList &ol,const DString &funcName)
 {
   struct yyguts_t *yyg = (struct yyguts_t*)yyscanner;
+  bool memberOfThis = yyextra->memberOfThis; // this->name(): a member, even beside a local auto variable name
+  yyextra->memberOfThis = false;
   //CodeClassDef *ccd=nullptr;
   DString locScope=yyextra->scopeName;
   DString locFunc=removeRedundantWhiteSpace(funcName);
@@ -3400,6 +3488,12 @@ static void generateFunctionLink(yyscan_t yyscanner,OutputCodeList &ol,const DSt
   {
     i=locFunc.rfind("\\");
     len=1; // for PHP
+  }
+  if (i==DString::npos && !memberOfThis && findAutoLocal(yyscanner,locFunc))
+  { // a call of a local variable, such as a lambda, not of a function of the same name
+    codifyLines(yyscanner,funcName);
+    addToSearchIndex(yyscanner,funcName);
+    goto exit;
   }
   if (i>0)
   {
@@ -3474,6 +3568,8 @@ static void generateFunctionLink(yyscan_t yyscanner,OutputCodeList &ol,const DSt
   }
   if (!getLink(yyscanner,locScope,funcWithScope,ol,funcName))
   {
+    // a call after this-> is a member's, not a local variable's of the same name (code.l takes it for one then)
+    if (memberOfThis) yyextra->isPrefixedWithThis = false;
     generateClassOrGlobalLink(yyscanner,ol,funcName);
   }
 exit:
@@ -4136,6 +4232,7 @@ void CCodeParser::parseCode(OutputCodeList &od,const DString &scopeName,const DS
   yyextra->insideTemplate = false;
   yyextra->theCallContext.clear();
   while (!yyextra->scopeStack.empty()) yyextra->scopeStack.pop();
+  yyextra->autoLocals.clear();
   yyextra->scopeName     = scopeName;
   DBG_CTX((stderr,"parseCCode %s\n",qPrint(scopeName)));
   yyextra->exampleBlock  = options.isExample();

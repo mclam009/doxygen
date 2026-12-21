@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="" xml:lang="en-US">
+  <compounddef id="906__local__auto__scope__end_8cpp" kind="file" language="C++">
+    <compoundname>906_local_auto_scope_end.cpp</compoundname>
+    <includes local="no">algorithm</includes>
+    <includes local="no">thread</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>906_local_auto_scope_end.cpp</label>
+        <link refid="906__local__auto__scope__end_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>algorithm</label>
+      </node>
+      <node id="3">
+        <label>thread</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="struct_config" prot="public">Config</innerclass>
+    <innerclass refid="struct_holder" prot="public">Holder</innerclass>
+    <innerclass refid="class_mgr" prot="public">Mgr</innerclass>
+    <innerclass refid="struct_meter" prot="public">Meter</innerclass>
+    <innerclass refid="struct_keep" prot="public">Keep</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int measure</definition>
+        <argsstring>(int value)</argsstring>
+        <name>measure</name>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>The function that the local lambda below shares its name with. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="906_local_auto_scope_end.cpp" line="12" column="5" bodyfile="906_local_auto_scope_end.cpp" bodystart="12" bodyend="12"/>
+        <references refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" compoundref="906__local__auto__scope__end_8cpp" startline="12" endline="12">measure</references>
+      </memberdef>
+      <memberdef kind="function" id="906__local__auto__scope__end_8cpp_1aa0799097fb0996415ab662e1dd046369" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int bench</definition>
+        <argsstring>(int n)</argsstring>
+        <name>bench</name>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="906_local_auto_scope_end.cpp" line="14" column="5" bodyfile="906_local_auto_scope_end.cpp" bodystart="14" bodyend="18"/>
+      </memberdef>
+      <memberdef kind="function" id="906__local__auto__scope__end_8cpp_1acfcddd694d91662e64bd3bc5db88a9d7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int real</definition>
+        <argsstring>(int value)</argsstring>
+        <name>real</name>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Calls <ref refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" kindref="member">measure()</ref> after the undocumented bench(), whose local lambda has ended. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="906_local_auto_scope_end.cpp" line="21" column="5" bodyfile="906_local_auto_scope_end.cpp" bodystart="21" bodyend="21"/>
+        <references refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" compoundref="906__local__auto__scope__end_8cpp" startline="12" endline="12">measure</references>
+        <references refid="906__local__auto__scope__end_8cpp_1acfcddd694d91662e64bd3bc5db88a9d7" compoundref="906__local__auto__scope__end_8cpp" startline="21" endline="21">real</references>
+      </memberdef>
+      <memberdef kind="function" id="906__local__auto__scope__end_8cpp_1af3ed3a6cce38712ad345718ab0ae454c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int tune</definition>
+        <argsstring>(int n)</argsstring>
+        <name>tune</name>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="906_local_auto_scope_end.cpp" line="29" column="5" bodyfile="906_local_auto_scope_end.cpp" bodystart="29" bodyend="33"/>
+      </memberdef>
+      <memberdef kind="function" id="906__local__auto__scope__end_8cpp_1a2ee47d2f78457663fb7cdaf72666b7c0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void require</definition>
+        <argsstring>(bool c, const char *m)</argsstring>
+        <name>require</name>
+        <param>
+          <type>bool</type>
+          <declname>c</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>m</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="906_local_auto_scope_end.cpp" line="53" column="6" bodyfile="906_local_auto_scope_end.cpp" bodystart="53" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="906__local__auto__scope__end_8cpp_1a4b27ef2ad543a4bb2da980a6f33a28e7" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void late_clear</definition>
+        <argsstring>()</argsstring>
+        <name>late_clear</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="906_local_auto_scope_end.cpp" line="55" column="6" bodyfile="906_local_auto_scope_end.cpp" bodystart="55" bodyend="73"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+      <para>A code block that leaves a block open, then a call of <ref refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" kindref="member">measure()</ref> in the next code block. <programlisting><codeline><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>open()<sp/>{</highlight></codeline><codeline><highlight class="normal"><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>measure<sp/>=<sp/>[](</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>value)<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>value;<sp/>};</highlight></codeline></programlisting> <programlisting><codeline><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>k<sp/>=<sp/><ref refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" kindref="member">measure</ref>(1);</highlight></codeline></programlisting> </para>
+    </detaileddescription>
+    <programlisting>
+      <codeline lineno="1">
+        <highlight class="comment">//<sp/>objective:<sp/>a<sp/>local<sp/>auto<sp/>variable<sp/>ends<sp/>with<sp/>its<sp/>block,<sp/>also<sp/>in<sp/>an<sp/>undocumented<sp/>function<sp/>and<sp/>in<sp/>a<sp/>code<sp/>block<sp/>that<sp/>leaves<sp/>a<sp/>block<sp/>open:<sp/>after<sp/>it,<sp/>a<sp/>call<sp/>of<sp/>its<sp/>name<sp/>links<sp/>to<sp/>the<sp/>function<sp/>of<sp/>that<sp/>name,<sp/>and<sp/>a<sp/>member<sp/>of<sp/>a<sp/>class<sp/>member<sp/>of<sp/>its<sp/>name<sp/>links;<sp/>in<sp/>a<sp/>member<sp/>function<sp/>defined<sp/>outside<sp/>its<sp/>class,<sp/>a<sp/>local<sp/>auto<sp/>variable<sp/>named<sp/>like<sp/>a<sp/>member<sp/>hides<sp/>the<sp/>member's<sp/>class<sp/>from<sp/>the<sp/>calls<sp/>on<sp/>it</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="2">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>check:<sp/>906__local__auto__scope__end_8cpp.xml</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="3">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>SOURCE_BROWSER=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="4">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>REFERENCES_RELATION=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="5">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>XML_PROGRAMLISTING=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="6">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>WARN_IF_UNDOCUMENTED=NO</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="8">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#include<sp/>&lt;algorithm&gt;</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="9">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#include<sp/>&lt;thread&gt;</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="10">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="12" refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" kindref="member">measure</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>value)<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>value;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="13">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="14">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>bench(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>n)</highlight>
+      </codeline>
+      <codeline lineno="15">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="16">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keyword">auto</highlight>
+        <highlight class="normal"><sp/>measure<sp/>=<sp/>[&amp;](</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>value)<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>value<sp/>+<sp/>n;<sp/>};</highlight>
+      </codeline>
+      <codeline lineno="17">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>measure(std::max(n,<sp/>1));</highlight>
+      </codeline>
+      <codeline lineno="18">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="19">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="21" refid="906__local__auto__scope__end_8cpp_1acfcddd694d91662e64bd3bc5db88a9d7" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="906__local__auto__scope__end_8cpp_1acfcddd694d91662e64bd3bc5db88a9d7" kindref="member">real</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>value)<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/><ref refid="906__local__auto__scope__end_8cpp_1a7d1bd41cdffa18f0b4b80c4e3c68a92c" kindref="member">measure</ref>(value);<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="22">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="24" refid="struct_config" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_config" kindref="compound">Config</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="26" refid="struct_config_1a3c18802840724d3dc851c49606989688" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_config_1a3c18802840724d3dc851c49606989688" kindref="member">size</ref>()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>1;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="27">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="28">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="29">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>tune(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>n)</highlight>
+      </codeline>
+      <codeline lineno="30">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="31">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keyword">auto</highlight>
+        <highlight class="normal"><sp/>cfg<sp/>=<sp/>[&amp;](</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>value)<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>value<sp/>+<sp/>n;<sp/>};</highlight>
+      </codeline>
+      <codeline lineno="32">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>cfg(std::max(n,<sp/>1));</highlight>
+      </codeline>
+      <codeline lineno="33">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="34">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="36" refid="struct_holder" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_holder" kindref="compound">Holder</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="37" refid="struct_holder_1a5ee03752bc398c3f90077e6402f1a942" refkind="member">
+        <highlight class="normal"><sp/><sp/><ref refid="struct_config" kindref="compound">Config</ref><sp/><ref refid="struct_holder_1a5ee03752bc398c3f90077e6402f1a942" kindref="member">cfg</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="39">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_holder_1a9ff5fb9acbb1811417725807b34c116b" kindref="member">real</ref>()<sp/></highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal">;</highlight>
+      </codeline>
+      <codeline lineno="40">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="41">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="42" refid="struct_holder_1a9ff5fb9acbb1811417725807b34c116b" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_holder_1a9ff5fb9acbb1811417725807b34c116b" kindref="member">Holder::real</ref>()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_holder_1a5ee03752bc398c3f90077e6402f1a942" kindref="member">cfg</ref>.<ref refid="struct_config_1a3c18802840724d3dc851c49606989688" kindref="member">size</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="43">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="45" refid="class_mgr" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">class<sp/></highlight>
+        <highlight class="normal"><ref refid="class_mgr" kindref="compound">Mgr</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="46">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">public</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="48" refid="class_mgr_1adb568ac3796a008e19cdf8734f517570" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keyword">static</highlight>
+        <highlight class="normal"><sp/><ref refid="class_mgr" kindref="compound">Mgr</ref><sp/>&amp;<ref refid="class_mgr_1adb568ac3796a008e19cdf8734f517570" kindref="member">instance</ref>();</highlight>
+      </codeline>
+      <codeline lineno="50" refid="class_mgr_1a9ec76af245759aa7fad752c01384f8ca" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="class_mgr_1a9ec76af245759aa7fad752c01384f8ca" kindref="member">clear</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>slot);</highlight>
+      </codeline>
+      <codeline lineno="51">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="52">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="53">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>require(</highlight>
+        <highlight class="keywordtype">bool</highlight>
+        <highlight class="normal"><sp/>c,<sp/></highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">char</highlight>
+        <highlight class="normal"><sp/>*m)<sp/>{<sp/>(void)c;<sp/>(void)m;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="54">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="55">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>late_clear()<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="56">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keyword">auto</highlight>
+        <highlight class="normal">&amp;<sp/>hp<sp/>=<sp/><ref refid="class_mgr_1adb568ac3796a008e19cdf8734f517570" kindref="member">Mgr::instance</ref>();</highlight>
+      </codeline>
+      <codeline lineno="57">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">Rendezvous<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="58">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">bool</highlight>
+        <highlight class="normal"><sp/>released<sp/>=<sp/></highlight>
+        <highlight class="keyword">false</highlight>
+        <highlight class="normal">;</highlight>
+      </codeline>
+      <codeline lineno="59">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">bool</highlight>
+        <highlight class="normal"><sp/>await(</highlight>
+        <highlight class="keywordtype">bool</highlight>
+        <highlight class="normal"><sp/>Rendezvous::*flag,<sp/></highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">char</highlight>
+        <highlight class="normal">*<sp/>what)<sp/>{<sp/>(void)what;<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>this-&gt;*flag;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="60">
+        <highlight class="normal"><sp/><sp/><sp/><sp/>}<sp/>r;</highlight>
+      </codeline>
+      <codeline lineno="61">
+        <highlight class="normal"><sp/><sp/><sp/><sp/>std::thread<sp/>a([&amp;]<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="62">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">LateClear<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="63">
+        <highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Mgr&amp;<sp/>hp;</highlight>
+      </codeline>
+      <codeline lineno="64">
+        <highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>Rendezvous&amp;<sp/>r;</highlight>
+      </codeline>
+      <codeline lineno="65">
+        <highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>~LateClear()<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="66">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordflow">if</highlight>
+        <highlight class="normal"><sp/>(r.await(&amp;Rendezvous::released,<sp/></highlight>
+        <highlight class="stringliteral">"not<sp/>released"</highlight>
+        <highlight class="normal">))<sp/>hp.<ref refid="class_mgr_1a9ec76af245759aa7fad752c01384f8ca" kindref="member">clear</ref>(0);</highlight>
+      </codeline>
+      <codeline lineno="67">
+        <highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight>
+      </codeline>
+      <codeline lineno="68">
+        <highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>};</highlight>
+      </codeline>
+      <codeline lineno="69">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keyword">thread_local</highlight>
+        <highlight class="normal"><sp/>LateClear<sp/>late{hp,<sp/>r};</highlight>
+      </codeline>
+      <codeline lineno="70">
+        <highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>(void)late;</highlight>
+      </codeline>
+      <codeline lineno="71">
+        <highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight>
+      </codeline>
+      <codeline lineno="72">
+        <highlight class="normal"><sp/><sp/><sp/><sp/>a.join();</highlight>
+      </codeline>
+      <codeline lineno="73">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="74">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="85">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="87" refid="struct_meter" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_meter" kindref="compound">Meter</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="89" refid="struct_meter_1ae0ffaaaf491390389045681cd022b15c" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_meter_1ae0ffaaaf491390389045681cd022b15c" kindref="member">size</ref>()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>3;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="90">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="91">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="93" refid="struct_keep" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_keep" kindref="compound">Keep</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="94" refid="struct_keep_1a97eb71b4995862a1b51294893b1b7fea" refkind="member">
+        <highlight class="normal"><sp/><sp/><ref refid="struct_config" kindref="compound">Config</ref><sp/><ref refid="struct_keep_1a97eb71b4995862a1b51294893b1b7fea" kindref="member">cfg</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="96">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_keep_1a88ddce6fbb5af79aaf227745f845ad4e" kindref="member">shadow</ref>()<sp/></highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal">;</highlight>
+      </codeline>
+      <codeline lineno="97">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="98">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="99" refid="struct_keep_1a88ddce6fbb5af79aaf227745f845ad4e" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_keep_1a88ddce6fbb5af79aaf227745f845ad4e" kindref="member">Keep::shadow</ref>()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keyword">auto</highlight>
+        <highlight class="normal"><sp/>cfg<sp/>=<sp/><ref refid="struct_meter" kindref="compound">Meter</ref>();<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_keep_1a97eb71b4995862a1b51294893b1b7fea" kindref="member">cfg</ref>.size();<sp/>}</highlight>
+      </codeline>
+    </programlisting>
+    <location file="906_local_auto_scope_end.cpp"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="" xml:lang="en-US">
+  <compounddef id="909__class__name__end_8cpp" kind="file" language="C++">
+    <compoundname>909_class_name_end.cpp</compoundname>
+    <innernamespace refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03">anonymous_namespace{909_class_name_end.cpp}</innernamespace>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="909__class__name__end_8cpp_1ae6a6f979c076cd930eebaa5575c953fb" prot="public" static="no" mutable="no">
+        <type>struct ident *</type>
+        <definition>struct ident* last_ident</definition>
+        <argsstring/>
+        <name>last_ident</name>
+        <initializer>= nullptr</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="909_class_name_end.cpp" line="17" column="12" bodyfile="909_class_name_end.cpp" bodystart="17" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="909__class__name__end_8cpp_1a47c0496cc7f24fc2812180258c8fe31d" prot="public" static="no" mutable="no">
+        <type>struct timespec</type>
+        <definition>struct timespec start_time</definition>
+        <argsstring/>
+        <name>start_time</name>
+        <initializer>= {0, 0}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="909_class_name_end.cpp" line="25" column="15" bodyfile="909_class_name_end.cpp" bodystart="25" bodyend="25"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+      <codeline lineno="1">
+        <highlight class="comment">//<sp/>objective:<sp/>a<sp/>class<sp/>name<sp/>that<sp/>ends<sp/>without<sp/>a<sp/>body<sp/>(a<sp/>forward<sp/>declaration,<sp/>a<sp/>pointer<sp/>or<sp/>a<sp/>variable<sp/>of<sp/>a<sp/>class<sp/>that<sp/>is<sp/>not<sp/>known)<sp/>does<sp/>not<sp/>make<sp/>the<sp/>next<sp/>anonymous<sp/>namespace<sp/>that<sp/>class,<sp/>in<sp/>each<sp/>spelling<sp/>of<sp/>the<sp/>namespace:<sp/>the<sp/>namespace's<sp/>names<sp/>link<sp/>in<sp/>its<sp/>undocumented<sp/>code</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="2">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>check:<sp/>909__class__name__end_8cpp.xml</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="3">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>SOURCE_BROWSER=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="4">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>REFERENCES_RELATION=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="5">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>XML_PROGRAMLISTING=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="6">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>WARN_IF_UNDOCUMENTED=NO</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="7">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>EXTRACT_ANON_NSPACES=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="9">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="10">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">ident;</highlight>
+      </codeline>
+      <codeline lineno="11" refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="13" refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03_1aa51b01dc286198c4e3b167f7513772ee" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03_1aa51b01dc286198c4e3b167f7513772ee" kindref="member">one</ref>()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>1;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="14">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>first()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/><ref refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03_1aa51b01dc286198c4e3b167f7513772ee" kindref="member">one</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="15">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="16">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="17">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">ident<sp/>*last_ident<sp/>=<sp/></highlight>
+        <highlight class="keyword">nullptr</highlight>
+        <highlight class="normal">;</highlight>
+      </codeline>
+      <codeline lineno="18">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace</highlight>
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="20" refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03_1a1b7622960429e491ff783dbd2f495623" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03_1a1b7622960429e491ff783dbd2f495623" kindref="member">two</ref>()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>2;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="21">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>second()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/><ref refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03_1a1b7622960429e491ff783dbd2f495623" kindref="member">two</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="22">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="23">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="24">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>a<sp/>variable<sp/>of<sp/>a<sp/>class<sp/>from<sp/>a<sp/>header<sp/>that<sp/>Doxygen<sp/>does<sp/>not<sp/>read</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="25">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">timespec<sp/>start_time<sp/>=<sp/>{0,<sp/>0};</highlight>
+      </codeline>
+      <codeline lineno="26">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="27">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="29" refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03_1a34401bb7a431e68a00a337f95568f041" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03_1a34401bb7a431e68a00a337f95568f041" kindref="member">three</ref>()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>3;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="30">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>third()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/><ref refid="namespaceanonymous__namespace_02909__class__name__end_8cpp_03_1a34401bb7a431e68a00a337f95568f041" kindref="member">three</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="31">
+        <highlight class="normal">}</highlight>
+      </codeline>
+    </programlisting>
+    <location file="909_class_name_end.cpp"/>
+  </compounddef>
+</doxygen>

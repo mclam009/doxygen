@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="" xml:lang="en-US">
+  <compounddef id="more__904__measure_8cpp" kind="file" language="C++">
+    <compoundname>more_904_measure.cpp</compoundname>
+    <innernamespace refid="namespacemixed">mixed</innernamespace>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="more__904__measure_8cpp_1a413682022b9e4ebc4ee850718b20e4d0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int mixed::measure</definition>
+        <argsstring>(int value)</argsstring>
+        <name>measure</name>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A function with the same name as a local lambda. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="more_904_measure.cpp" line="11" column="1" bodyfile="more_904_measure.cpp" bodystart="5" bodyend="8"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+      <codeline lineno="1">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="2" refid="namespacemixed" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal">
+          <ref refid="namespacemixed" kindref="compound">mixed</ref>
+        </highlight>
+      </codeline>
+      <codeline lineno="3">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="5" refid="namespacemixed_1a413682022b9e4ebc4ee850718b20e4d0" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacemixed_1a413682022b9e4ebc4ee850718b20e4d0" kindref="member">measure</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>value)</highlight>
+      </codeline>
+      <codeline lineno="6">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="7">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>value;</highlight>
+      </codeline>
+      <codeline lineno="8">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="9">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="10">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="11">
+        <highlight class="normal"/>
+        <highlight class="keyword">using<sp/></highlight>
+        <highlight class="normal"><ref refid="namespacemixed_1a413682022b9e4ebc4ee850718b20e4d0" kindref="member">mixed::measure</ref>;</highlight>
+      </codeline>
+    </programlisting>
+    <location file="more_904_measure.cpp"/>
+  </compounddef>
+</doxygen>

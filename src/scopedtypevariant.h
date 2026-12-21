@@ -101,12 +101,15 @@ class VariableContext
       Scope *scope = m_scopes.empty() ? &m_globalScope : &m_scopes.back();
       scope->emplace(name.str(),std::move(stv)); // add it to a list
     }
-    const ScopedTypeVariant *findVariable(const DString &name)
+    //! the variable of this name in the innermost scope that has one, else in the global scope; *depth, if given, is
+    //! that scope's depth (see depth())
+    const ScopedTypeVariant *findVariable(const DString &name,size_t *depth=nullptr)
     {
       const ScopedTypeVariant *result = nullptr;
       if (name.empty()) return result;
 
       // search from inner to outer scope
+      size_t d = m_scopes.size();
       auto it = std::rbegin(m_scopes);
       while (it != std::rend(m_scopes))
       {
@@ -114,19 +117,24 @@ class VariableContext
         if (it2 != std::end(*it))
         {
           result = &it2->second;
+          if (depth) *depth = d;
           return result;
         }
         ++it;
+        --d;
       }
       // nothing found -> also try the global scope
       auto it2 = m_globalScope.find(name.str());
       if (it2 != m_globalScope.end())
       {
         result = &it2->second;
+        if (depth) *depth = 0;
       }
       return result;
     }
     bool atGlobalScope() const { return m_scopes.empty(); }
+    //! the number of scopes pushed: the depth of the innermost scope, 0 for the global scope
+    size_t depth() const { return m_scopes.size(); }
 
   private:
     Scope              m_globalScope;
