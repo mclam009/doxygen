@@ -1462,6 +1462,12 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                           }
                                         }
 <Body,FuncCall,BodyVar>"{"              {
+                                          if (YY_START==FuncCall && yyextra->bracketCount>0 && yyextra->searchingForBody &&
+                                              yyextra->currentMemberDef && yyextra->currentMemberDef->isFunctionOrSignalSlot())
+                                          { // braces inside the parameter list of the function defined here (a default
+                                            // argument), not its body; a variable's initializer keeps this rule
+                                            REJECT;
+                                          }
                                           yyextra->theVarContext.pushScope();
                                           yyextra->theCallContext.pushScope(yyextra->name, yyextra->type, yyextra->bracketCount);
                                           yyextra->bracketCount = 0;
@@ -1664,7 +1670,10 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                           {
                                             yyextra->code->codify(yytext);
                                             yyextra->skipInlineInitContext=YY_START;
-                                            yyextra->curlyCount=0;
+                                            // FuncCall comes here only for a default argument (see the rule for '{' in
+                                            // Body), whose nested braces are counted; a member call's brace argument
+                                            // ends at its first '}', as before
+                                            yyextra->curlyCount=YY_START==FuncCall ? 1 : 0;
                                             BEGIN(InlineInit);
                                           }
                                           else

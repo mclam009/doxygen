@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="" xml:lang="en-US">
+  <compounddef id="903__default__arg__braces_8cpp" kind="file" language="C++">
+    <compoundname>903_default_arg_braces.cpp</compoundname>
+    <includes local="no">vector</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>903_default_arg_braces.cpp</label>
+        <link refid="903__default__arg__braces_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structbeta_1_1_pair" prot="public">beta::Pair</innerclass>
+    <innernamespace refid="namespacebeta">beta</innernamespace>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="903__default__arg__braces_8cpp_1a555464229be014abc2cc3316f85c67d7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void print_row</definition>
+        <argsstring>(const char *label)</argsstring>
+        <name>print_row</name>
+        <param>
+          <type>const char *</type>
+          <declname>label</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function with the name of the namespace's own. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="903_default_arg_braces.cpp" line="10" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="10" bodyend="10"/>
+        <references refid="903__default__arg__braces_8cpp_1a555464229be014abc2cc3316f85c67d7" compoundref="903__default__arg__braces_8cpp" startline="10" endline="10">print_row</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+      <codeline lineno="1">
+        <highlight class="comment">//<sp/>objective:<sp/>test<sp/>that<sp/>the<sp/>braces<sp/>of<sp/>a<sp/>default<sp/>argument<sp/>are<sp/>not<sp/>taken<sp/>for<sp/>the<sp/>function<sp/>body</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="2">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>check:<sp/>namespacebeta.xml</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="3">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>check:<sp/>903__default__arg__braces_8cpp.xml</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="4">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>REFERENCES_RELATION=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="5">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>XML_PROGRAMLISTING=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="7">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#include<sp/>&lt;vector&gt;</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="8">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="10" refid="903__default__arg__braces_8cpp_1a555464229be014abc2cc3316f85c67d7" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="903__default__arg__braces_8cpp_1a555464229be014abc2cc3316f85c67d7" kindref="member">print_row</ref>(</highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">char</highlight>
+        <highlight class="normal"><sp/>*label)<sp/>{<sp/>(void)label;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="11">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="13" refid="namespacebeta" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespacebeta" kindref="compound">beta</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="15" refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row</ref>(</highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">char</highlight>
+        <highlight class="normal"><sp/>*label)<sp/>{<sp/>(void)label;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="16">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="18" refid="namespacebeta_1a8ec54ea4eb748c495692ec71c06adc88" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1a8ec54ea4eb748c495692ec71c06adc88" kindref="member">plain</ref>(</highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal"><sp/>std::vector&lt;int&gt;<sp/>&amp;args)<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="19">
+        <highlight class="normal"><sp/><sp/><ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row</ref>(</highlight>
+        <highlight class="stringliteral">"x"</highlight>
+        <highlight class="normal">);</highlight>
+      </codeline>
+      <codeline lineno="20">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="21">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="23" refid="namespacebeta_1aaceb4f8fa8f1f8c4ab9600aa643e9a2e" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1aaceb4f8fa8f1f8c4ab9600aa643e9a2e" kindref="member">report</ref>(</highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal"><sp/>std::vector&lt;int&gt;<sp/>&amp;args<sp/>=<sp/>{})<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="24">
+        <highlight class="normal"><sp/><sp/><ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row</ref>(</highlight>
+        <highlight class="stringliteral">"x"</highlight>
+        <highlight class="normal">);</highlight>
+      </codeline>
+      <codeline lineno="25">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="26">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="28" refid="namespacebeta_1a326775e05c1496daabf34e4df0ac80f7" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1a326775e05c1496daabf34e4df0ac80f7" kindref="member">report_typed</ref>(</highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal"><sp/>std::vector&lt;int&gt;<sp/>&amp;args<sp/>=<sp/>std::vector&lt;int&gt;{})<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="29">
+        <highlight class="normal"><sp/><sp/><ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row</ref>(</highlight>
+        <highlight class="stringliteral">"y"</highlight>
+        <highlight class="normal">);</highlight>
+      </codeline>
+      <codeline lineno="30">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="31">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="33" refid="structbeta_1_1_pair" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="structbeta_1_1_pair" kindref="compound">Pair</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="34" refid="structbeta_1_1_pair_1aeb9033b02a8302c7d07f0c6061e4b8ef" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="structbeta_1_1_pair_1aeb9033b02a8302c7d07f0c6061e4b8ef" kindref="member">a</ref>;<sp/><sp/><sp/><sp/></highlight>
+      </codeline>
+      <codeline lineno="35" refid="structbeta_1_1_pair_1a73629ba2e84a45396d0b7269e93dfdb1" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="structbeta_1_1_pair_1a73629ba2e84a45396d0b7269e93dfdb1" kindref="member">b</ref>[2];<sp/></highlight>
+      </codeline>
+      <codeline lineno="36">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="37">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="39" refid="namespacebeta_1aee91e317358066b4d455f3af3b814df6" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1aee91e317358066b4d455f3af3b814df6" kindref="member">nested</ref>(<ref refid="structbeta_1_1_pair" kindref="compound">Pair</ref><sp/>p<sp/>=<sp/>{1,<sp/>{2,<sp/>3}})<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="40">
+        <highlight class="normal"><sp/><sp/><ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row</ref>(</highlight>
+        <highlight class="stringliteral">"n"</highlight>
+        <highlight class="normal">);</highlight>
+      </codeline>
+      <codeline lineno="41">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="42">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="44" refid="namespacebeta_1a446f11b1b05bab8b8391999fcc0ee3a3" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1a446f11b1b05bab8b8391999fcc0ee3a3" kindref="member">with_callback</ref>(</highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>(*callback)(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal">)<sp/>=<sp/>[](</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>c)<sp/>{<sp/>(void)c;<sp/>})<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="45">
+        <highlight class="normal"><sp/><sp/><ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row</ref>(</highlight>
+        <highlight class="stringliteral">"c"</highlight>
+        <highlight class="normal">);</highlight>
+      </codeline>
+      <codeline lineno="46">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="47">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="49" refid="namespacebeta_1a483f7c5ee606863fefb3e55fdb62f058" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">bool</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1a483f7c5ee606863fefb3e55fdb62f058" kindref="member">add</ref>(</highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">char</highlight>
+        <highlight class="normal"><sp/>*name,<sp/></highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>(*callback)(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal">))<sp/>{<sp/>(void)name;<sp/>(void)callback;<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">true</highlight>
+        <highlight class="normal">;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="50">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="52" refid="namespacebeta_1afd12ea8c247b9cad2172f70be6b05adf" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">bool</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacebeta_1afd12ea8c247b9cad2172f70be6b05adf" kindref="member">registered</ref><sp/>=<sp/><ref refid="namespacebeta_1a483f7c5ee606863fefb3e55fdb62f058" kindref="member">add</ref>(</highlight>
+        <highlight class="stringliteral">"v"</highlight>
+        <highlight class="normal">,<sp/>[](</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>c)<sp/>{<sp/>(void)c;<sp/><ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row</ref>(</highlight>
+        <highlight class="stringliteral">"v"</highlight>
+        <highlight class="normal">);<sp/>});</highlight>
+      </codeline>
+      <codeline lineno="53">
+        <highlight class="normal">}</highlight>
+      </codeline>
+    </programlisting>
+    <location file="903_default_arg_braces.cpp"/>
+  </compounddef>
+</doxygen>

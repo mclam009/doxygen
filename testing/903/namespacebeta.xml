@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="" xml:lang="en-US">
+  <compounddef id="namespacebeta" kind="namespace" language="C++">
+    <compoundname>beta</compoundname>
+    <innerclass refid="structbeta_1_1_pair" prot="public">beta::Pair</innerclass>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="namespacebeta_1afd12ea8c247b9cad2172f70be6b05adf" prot="public" static="no" mutable="no">
+        <type>const bool</type>
+        <definition>const bool beta::registered</definition>
+        <argsstring/>
+        <name>registered</name>
+        <qualifiedname>beta::registered</qualifiedname>
+        <initializer>= <ref refid="namespacebeta_1a483f7c5ee606863fefb3e55fdb62f058" kindref="member">add</ref>("v", [](int c) { (void)c; <ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row</ref>("v"); })</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A variable whose initializer passes a lambda that calls <ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row()</ref>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="903_default_arg_braces.cpp" line="52" column="12" bodyfile="903_default_arg_braces.cpp" bodystart="52" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void beta::print_row</definition>
+        <argsstring>(const char *label)</argsstring>
+        <name>print_row</name>
+        <qualifiedname>beta::print_row</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>label</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Prints a label. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="903_default_arg_braces.cpp" line="15" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="15" bodyend="15"/>
+        <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
+      </memberdef>
+      <memberdef kind="function" id="namespacebeta_1a8ec54ea4eb748c495692ec71c06adc88" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void beta::plain</definition>
+        <argsstring>(const std::vector&lt; int &gt; &amp;args)</argsstring>
+        <name>plain</name>
+        <qualifiedname>beta::plain</qualifiedname>
+        <param>
+          <type>const std::vector&lt; int &gt; &amp;</type>
+          <declname>args</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Calls <ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row()</ref>, without a default argument. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="903_default_arg_braces.cpp" line="18" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="18" bodyend="20"/>
+        <references refid="namespacebeta_1a8ec54ea4eb748c495692ec71c06adc88" compoundref="903__default__arg__braces_8cpp" startline="18" endline="20">plain</references>
+        <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
+      </memberdef>
+      <memberdef kind="function" id="namespacebeta_1aaceb4f8fa8f1f8c4ab9600aa643e9a2e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void beta::report</definition>
+        <argsstring>(const std::vector&lt; int &gt; &amp;args={})</argsstring>
+        <name>report</name>
+        <qualifiedname>beta::report</qualifiedname>
+        <param>
+          <type>const std::vector&lt; int &gt; &amp;</type>
+          <declname>args</declname>
+          <defval>{}</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Calls <ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row()</ref>, with an empty initializer list as the default argument. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="903_default_arg_braces.cpp" line="23" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="23" bodyend="25"/>
+        <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
+        <references refid="namespacebeta_1aaceb4f8fa8f1f8c4ab9600aa643e9a2e" compoundref="903__default__arg__braces_8cpp" startline="23" endline="25">report</references>
+      </memberdef>
+      <memberdef kind="function" id="namespacebeta_1a326775e05c1496daabf34e4df0ac80f7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void beta::report_typed</definition>
+        <argsstring>(const std::vector&lt; int &gt; &amp;args=std::vector&lt; int &gt;{})</argsstring>
+        <name>report_typed</name>
+        <qualifiedname>beta::report_typed</qualifiedname>
+        <param>
+          <type>const std::vector&lt; int &gt; &amp;</type>
+          <declname>args</declname>
+          <defval>std::vector&lt; int &gt;{}</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Calls <ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row()</ref>, with a braced temporary as the default argument. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="903_default_arg_braces.cpp" line="28" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="28" bodyend="30"/>
+        <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
+        <references refid="namespacebeta_1a326775e05c1496daabf34e4df0ac80f7" compoundref="903__default__arg__braces_8cpp" startline="28" endline="30">report_typed</references>
+      </memberdef>
+      <memberdef kind="function" id="namespacebeta_1aee91e317358066b4d455f3af3b814df6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void beta::nested</definition>
+        <argsstring>(Pair p={1, {2, 3}})</argsstring>
+        <name>nested</name>
+        <qualifiedname>beta::nested</qualifiedname>
+        <param>
+          <type>
+            <ref refid="structbeta_1_1_pair" kindref="compound">Pair</ref>
+          </type>
+          <declname>p</declname>
+          <defval>{1, {2, 3}}</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Calls <ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row()</ref>, with nested braces in the default argument. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="903_default_arg_braces.cpp" line="39" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="39" bodyend="41"/>
+        <references refid="namespacebeta_1aee91e317358066b4d455f3af3b814df6" compoundref="903__default__arg__braces_8cpp" startline="39" endline="41">nested</references>
+        <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
+      </memberdef>
+      <memberdef kind="function" id="namespacebeta_1a446f11b1b05bab8b8391999fcc0ee3a3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void beta::with_callback</definition>
+        <argsstring>(void(*callback)(int)=[](int c) {(void) c;})</argsstring>
+        <name>with_callback</name>
+        <qualifiedname>beta::with_callback</qualifiedname>
+        <param>
+          <type>void(*)(int)</type>
+          <declname>callback</declname>
+          <defval>[](int c) {(void) c;}</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Calls <ref refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" kindref="member">print_row()</ref>, with a lambda as the default argument. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="903_default_arg_braces.cpp" line="44" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="44" bodyend="46"/>
+        <references refid="namespacebeta_1ae87e8d32863e0e2bdac65dc86e89db33" compoundref="903__default__arg__braces_8cpp" startline="15" endline="15">print_row</references>
+        <references refid="namespacebeta_1a446f11b1b05bab8b8391999fcc0ee3a3" compoundref="903__default__arg__braces_8cpp" startline="44" endline="46">with_callback</references>
+      </memberdef>
+      <memberdef kind="function" id="namespacebeta_1a483f7c5ee606863fefb3e55fdb62f058" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool beta::add</definition>
+        <argsstring>(const char *name, void(*callback)(int))</argsstring>
+        <name>add</name>
+        <qualifiedname>beta::add</qualifiedname>
+        <param>
+          <type>const char *</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type>void(*)(int)</type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Takes a callback. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="903_default_arg_braces.cpp" line="49" column="13" bodyfile="903_default_arg_braces.cpp" bodystart="49" bodyend="49"/>
+        <references refid="namespacebeta_1a483f7c5ee606863fefb3e55fdb62f058" compoundref="903__default__arg__braces_8cpp" startline="49" endline="49">add</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+      <para>A namespace. </para>
+    </detaileddescription>
+    <location file="903_default_arg_braces.cpp" line="13" column="1"/>
+  </compounddef>
+</doxygen>
