@@ -3428,7 +3428,7 @@ NONLopt [^\n]*
                                             BEGIN(yyextra->lastRawStringContext);
                                           }
                                         }
-<RawString>[^)]+                        {
+<RawString>[^)\n]+                      {
                                           *yyextra->pCopyRawString += yytext;
                                           yyextra->fullArgString+=yytext;
                                         }
