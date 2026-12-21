@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="" xml:lang="en-US">
+  <compounddef id="more__905__measure_8hpp" kind="file" language="C++">
+    <compoundname>more_905_measure.hpp</compoundname>
+    <includedby refid="905__imported__using__function__link_8cpp" local="yes">905_imported_using_function_link.cpp</includedby>
+    <includedby refid="more__905__second__import_8cpp" local="yes">more_905_second_import.cpp</includedby>
+    <invincdepgraph>
+      <node id="2">
+        <label>905_imported_using_function_link.cpp</label>
+        <link refid="905__imported__using__function__link_8cpp"/>
+      </node>
+      <node id="1">
+        <label>more_905_measure.hpp</label>
+        <link refid="more__905__measure_8hpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>more_905_second_import.cpp</label>
+        <link refid="more__905__second__import_8cpp"/>
+      </node>
+    </invincdepgraph>
+    <innernamespace refid="namespacemixed">mixed</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="more_905_measure.hpp"/>
+  </compounddef>
+</doxygen>

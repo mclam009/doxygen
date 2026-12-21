@@ -2420,6 +2420,14 @@ static void findUsingDeclImports(const Entry *root)
         }
         const MemberDef *md = toMemberDef(def);
         AUTO_TRACE_ADD("found member '{}' for name '{}'",md->qualifiedName(),root->name);
+        if (nd)
+        {
+          nd->addUsingDeclaration(def);
+        }
+        else if (fd)
+        {
+          fd->addUsingDeclaration(def);
+        }
         DString fileName = root->fileName;
         if (fileName.empty() && root->tagInfo())
         {

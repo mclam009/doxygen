@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="" xml:lang="en-US">
+  <compounddef id="more__905__second__import_8cpp" kind="file" language="C++">
+    <compoundname>more_905_second_import.cpp</compoundname>
+    <includes refid="more__905__measure_8hpp" local="yes">more_905_measure.hpp</includes>
+    <incdepgraph>
+      <node id="2">
+        <label>more_905_measure.hpp</label>
+        <link refid="more__905__measure_8hpp"/>
+      </node>
+      <node id="1">
+        <label>more_905_second_import.cpp</label>
+        <link refid="more__905__second__import_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+    </incdepgraph>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="more__905__second__import_8cpp_1a40318339db070d0e6ee6bf5ee8ddf87d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int second_import</definition>
+        <argsstring>(int value)</argsstring>
+        <name>second_import</name>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="more_905_second_import.cpp" line="5" column="5" bodyfile="more_905_second_import.cpp" bodystart="5" bodyend="8"/>
+        <references refid="namespacemixed_1a413682022b9e4ebc4ee850718b20e4d0" compoundref="more__905__measure_8hpp" startline="6" endline="9">mixed::measure</references>
+        <references refid="more__905__second__import_8cpp_1a40318339db070d0e6ee6bf5ee8ddf87d" compoundref="more__905__second__import_8cpp" startline="5" endline="8">second_import</references>
+      </memberdef>
+      <memberdef kind="function" id="more__905__second__import_8cpp_1a413682022b9e4ebc4ee850718b20e4d0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int mixed::measure</definition>
+        <argsstring>(int value)</argsstring>
+        <name>measure</name>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+          <para>Returns the input unchanged. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="more_905_second_import.cpp" line="3" column="1" bodyfile="more_905_measure.hpp" bodystart="6" bodyend="9"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="more_905_second_import.cpp"/>
+  </compounddef>
+</doxygen>
