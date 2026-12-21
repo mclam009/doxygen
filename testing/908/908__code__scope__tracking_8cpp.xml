@@ -1,0 +1,1762 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="" xml:lang="en-US">
+  <compounddef id="908__code__scope__tracking_8cpp" kind="file" language="C++">
+    <compoundname>908_code_scope_tracking.cpp</compoundname>
+    <includes local="no">algorithm</includes>
+    <includes local="no">initializer_list</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>908_code_scope_tracking.cpp</label>
+        <link refid="908__code__scope__tracking_8cpp"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>algorithm</label>
+      </node>
+      <node id="3">
+        <label>initializer_list</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="struct_cfg" prot="public">Cfg</innerclass>
+    <innerclass refid="struct_box" prot="public">Box</innerclass>
+    <innerclass refid="classopt_1_1gui_1_1_panel" prot="public">opt::gui::Panel</innerclass>
+    <innerclass refid="class_keeper" prot="public">Keeper</innerclass>
+    <innerclass refid="classopt_1_1_dialog" prot="public">opt::Dialog</innerclass>
+    <innerclass refid="struct_stats" prot="public">Stats</innerclass>
+    <innerclass refid="class_box2" prot="public">Box2</innerclass>
+    <innerclass refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gizmo" prot="public">anonymous_namespace{908_code_scope_tracking.cpp}::Gizmo</innerclass>
+    <innerclass refid="struct_ticker" prot="public">Ticker</innerclass>
+    <innerclass refid="structsp_1_1_sensor" prot="public">sp::Sensor</innerclass>
+    <innerclass refid="structsp_1_1_probe" prot="public">sp::Probe</innerclass>
+    <innerclass refid="structouter_1_1inner_1_1_part" prot="public">outer::inner::Part</innerclass>
+    <innerclass refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget" prot="public">anonymous_namespace{908_code_scope_tracking.cpp}::Gadget</innerclass>
+    <innerclass refid="struct_tool" prot="public">Tool</innerclass>
+    <innerclass refid="structapp_1_1core_1_1_engine" prot="public">app::core::Engine</innerclass>
+    <innerclass refid="struct_pump" prot="public">Pump</innerclass>
+    <innerclass refid="struct_setting" prot="public">Setting</innerclass>
+    <innerclass refid="struct_pair" prot="public">Pair</innerclass>
+    <innerclass refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_widget" prot="public">anonymous_namespace{908_code_scope_tracking.cpp}::Widget</innerclass>
+    <innerclass refid="struct_tools" prot="public">Tools</innerclass>
+    <innerclass refid="struct_lamp" prot="public">Lamp</innerclass>
+    <innerclass refid="struct_knob" prot="public">Knob</innerclass>
+    <innerclass refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_knob" prot="public">anonymous_namespace{908_code_scope_tracking.cpp}::Knob</innerclass>
+    <innernamespace refid="namespacetbbx">tbbx</innernamespace>
+    <innernamespace refid="namespacemixed">mixed</innernamespace>
+    <innernamespace refid="namespacecolor">color</innernamespace>
+    <innernamespace refid="namespaceopt">opt</innernamespace>
+    <innernamespace refid="namespaceopt_1_1gui">opt::gui</innernamespace>
+    <innernamespace refid="namespaceanonymous__namespace_02908__code__scope__tracking_8cpp_03">anonymous_namespace{908_code_scope_tracking.cpp}</innernamespace>
+    <innernamespace refid="namespacesp">sp</innernamespace>
+    <innernamespace refid="namespaceouter">outer</innernamespace>
+    <innernamespace refid="namespaceouter_1_1inner">outer::inner</innernamespace>
+    <innernamespace refid="namespaceapp">app</innernamespace>
+    <innernamespace refid="namespaceapp_1_1core">app::core</innernamespace>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="908__code__scope__tracking_8cpp_1a29cdc1217c1892235e28fdefd2dd0949" prot="public" static="no" mutable="no">
+        <type>
+          <ref refid="struct_cfg" kindref="compound">Cfg</ref>
+        </type>
+        <definition>Cfg defaults</definition>
+        <argsstring/>
+        <name>defaults</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>The default configuration. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="135" column="12" bodyfile="908_code_scope_tracking.cpp" bodystart="135" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1a22905536c07669d26a089c26e5e763a7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void print_row</definition>
+        <argsstring>(int v)</argsstring>
+        <name>print_row</name>
+        <param>
+          <type>int</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function with the name of a function in mixed. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="13" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="13" bodyend="13"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1af4b57d21919c42d55af03391f91a1c08" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int size</definition>
+        <argsstring>()</argsstring>
+        <name>size</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function with the name of a member of <ref refid="struct_box" kindref="compound">Box</ref>. <simplesect kind="return"><para>0. </para></simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="15" column="12" bodyfile="908_code_scope_tracking.cpp" bodystart="15" bodyend="15"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1aee800727c7f02d966a7da9dafd52453b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void register_all</definition>
+        <argsstring>()</argsstring>
+        <name>register_all</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function with the name of a function in opt. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="17" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="17" bodyend="17"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1ad20897c5c8bd47f5d4005989bead0e55" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void reset</definition>
+        <argsstring>()</argsstring>
+        <name>reset</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function with the name of members of <ref refid="class_keeper" kindref="compound">Keeper</ref>, <ref refid="classopt_1_1_dialog" kindref="compound">opt::Dialog</ref>, <ref refid="class_box2" kindref="compound">Box2</ref>, <ref refid="structsp_1_1_sensor" kindref="compound">sp::Sensor</ref>, <ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget" kindref="compound">Gadget</ref>, <ref refid="struct_setting" kindref="compound">Setting</ref>, <ref refid="struct_pair" kindref="compound">Pair</ref>, <ref refid="struct_tools" kindref="compound">Tools</ref>, <ref refid="struct_lamp" kindref="compound">Lamp</ref>, Part, <ref refid="struct_tool" kindref="compound">Tool</ref> and <ref refid="struct_pump" kindref="compound">Pump</ref>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="19" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="19" bodyend="19"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1af986d622f4b89078414e733424dd79e5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void between</definition>
+        <argsstring>()</argsstring>
+        <name>between</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function between the class and the definitions of its members. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="99" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="99" bodyend="99"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1aebffc61e5e2695005fef15104d4ef8be" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void tune</definition>
+        <argsstring>(int n=defaults.outer, Cfg c={})</argsstring>
+        <name>tune</name>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+          <defval>defaults.outer</defval>
+        </param>
+        <param>
+          <type>
+            <ref refid="struct_cfg" kindref="compound">Cfg</ref>
+          </type>
+          <declname>c</declname>
+          <defval>{}</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>Takes a count after a member access and a braced default argument. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="137" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="137" bodyend="137"/>
+        <references refid="908__code__scope__tracking_8cpp_1a29cdc1217c1892235e28fdefd2dd0949" compoundref="908__code__scope__tracking_8cpp" startline="135">defaults</references>
+        <references refid="908__code__scope__tracking_8cpp_1a22905536c07669d26a089c26e5e763a7" compoundref="908__code__scope__tracking_8cpp" startline="13" endline="13">print_row</references>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1a7aee6e9ec224b9bdb0c6d8973d629b56" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class Body</type>
+          </param>
+        </templateparamlist>
+        <type>int</type>
+        <definition>static int each</definition>
+        <argsstring>(int n, const Body &amp;body)</argsstring>
+        <name>each</name>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>const Body &amp;</type>
+          <declname>body</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="146" column="12" bodyfile="908_code_scope_tracking.cpp" bodystart="146" bodyend="150"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1af1c959d1f14806c826daffee2f49633a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int checks</definition>
+        <argsstring>(bool pass, Stats &amp;s, int v)</argsstring>
+        <name>checks</name>
+        <param>
+          <type>bool</type>
+          <declname>pass</declname>
+        </param>
+        <param>
+          <type><ref refid="struct_stats" kindref="compound">Stats</ref> &amp;</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>v</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="152" column="5" bodyfile="908_code_scope_tracking.cpp" bodystart="152" bodyend="157"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1a873dd91783f9efb4a590aded1f70d6b0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void tick</definition>
+        <argsstring>()</argsstring>
+        <name>tick</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global tick. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="177" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="177" bodyend="177"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1a172df06404ec241cee5281536db603a7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void settle</definition>
+        <argsstring>()</argsstring>
+        <name>settle</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function with a body, which ends the search for one that Part's documented member q leaves on. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="223" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="223" bodyend="223"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1ade5ca64a2c6f7860f84852da88a3a3bc" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void init</definition>
+        <argsstring>(int)</argsstring>
+        <name>init</name>
+        <param>
+          <type>int</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="286" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="286" bodyend="288"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1acae9d980fbb9a96d8761935885946532" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void start</definition>
+        <argsstring>(int)</argsstring>
+        <name>start</name>
+        <param>
+          <type>int</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="302" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="302" bodyend="304"/>
+      </memberdef>
+      <memberdef kind="function" id="908__code__scope__tracking_8cpp_1a5092f825b5e97bc2b684c5ccd8b17618" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void turn</definition>
+        <argsstring>()</argsstring>
+        <name>turn</name>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+          <para>A global function with the name of a member of <ref refid="struct_knob" kindref="compound">Knob</ref>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="908_code_scope_tracking.cpp" line="347" column="13" bodyfile="908_code_scope_tracking.cpp" bodystart="347" bodyend="347"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+      <codeline lineno="1">
+        <highlight class="comment">//<sp/>objective:<sp/>the<sp/>code<sp/>parser<sp/>tracks<sp/>scopes<sp/>in<sp/>undocumented<sp/>code:<sp/>a<sp/>block<sp/>in<sp/>a<sp/>member<sp/>call's<sp/>arguments,<sp/>a<sp/>constructor's<sp/>member<sp/>initializers<sp/>and<sp/>a<sp/>conditional<sp/>operator<sp/>after<sp/>a<sp/>call;<sp/>an<sp/>unqualified<sp/>name<sp/>links<sp/>only<sp/>to<sp/>what<sp/>is<sp/>visible;<sp/>the<sp/>body<sp/>of<sp/>a<sp/>constructor<sp/>defined<sp/>outside<sp/>its<sp/>class<sp/>is<sp/>in<sp/>that<sp/>class;<sp/>an<sp/>undocumented<sp/>constructor's<sp/>body<sp/>is<sp/>in<sp/>its<sp/>class<sp/>also<sp/>for<sp/>a<sp/>class<sp/>template<sp/>and<sp/>when<sp/>its<sp/>name<sp/>repeats<sp/>the<sp/>namespace,<sp/>and<sp/>in<sp/>the<sp/>scope<sp/>around<sp/>it<sp/>when<sp/>its<sp/>class<sp/>is<sp/>not<sp/>found,<sp/>also<sp/>right<sp/>after<sp/>a<sp/>documented<sp/>definition<sp/>without<sp/>a<sp/>body,<sp/>and<sp/>when<sp/>the<sp/>class<sp/>that<sp/>its<sp/>name<sp/>finds<sp/>is<sp/>outside<sp/>the<sp/>namespace<sp/>of<sp/>the<sp/>definition<sp/>(another<sp/>class<sp/>of<sp/>that<sp/>name);<sp/>a<sp/>class<sp/>whose<sp/>name<sp/>is<sp/>qualified<sp/>from<sp/>a<sp/>namespace<sp/>around<sp/>the<sp/>code,<sp/>and<sp/>one<sp/>of<sp/>the<sp/>global<sp/>scope<sp/>after<sp/>a<sp/>class<sp/>scope<sp/>that<sp/>scopeName<sp/>keeps<sp/>in<sp/>part;<sp/>as<sp/>in<sp/>1.18.0,<sp/>the<sp/>name<sp/>at<sp/>the<sp/>head<sp/>of<sp/>a<sp/>class<sp/>with<sp/>a<sp/>documented<sp/>constructor<sp/>links<sp/>to<sp/>the<sp/>constructor</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="2">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>check:<sp/>908__code__scope__tracking_8cpp.xml</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="3">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>SOURCE_BROWSER=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="4">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>REFERENCES_RELATION=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="5">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>XML_PROGRAMLISTING=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="6">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>WARN_IF_UNDOCUMENTED=NO</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="7">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>config:<sp/>EXTRACT_ANON_NSPACES=YES</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="9">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#include<sp/>&lt;algorithm&gt;</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="10">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#include<sp/>&lt;initializer_list&gt;</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="11">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="13" refid="908__code__scope__tracking_8cpp_1a22905536c07669d26a089c26e5e763a7" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1a22905536c07669d26a089c26e5e763a7" kindref="member">print_row</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>v)<sp/>{<sp/>(void)v;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="15" refid="908__code__scope__tracking_8cpp_1af4b57d21919c42d55af03391f91a1c08" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1af4b57d21919c42d55af03391f91a1c08" kindref="member">size</ref>()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>0;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="17" refid="908__code__scope__tracking_8cpp_1aee800727c7f02d966a7da9dafd52453b" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1aee800727c7f02d966a7da9dafd52453b" kindref="member">register_all</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="19" refid="908__code__scope__tracking_8cpp_1ad20897c5c8bd47f5d4005989bead0e55" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1ad20897c5c8bd47f5d4005989bead0e55" kindref="member">reset</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="20">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="22" refid="namespacetbbx" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespacetbbx" kindref="compound">tbbx</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="24" refid="namespacetbbx_1ad0d9b071e205b3fc12cdd06147eb7d84" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">template</highlight>
+        <highlight class="normal"><sp/>&lt;</highlight>
+        <highlight class="keyword">class</highlight>
+        <highlight class="normal"><sp/>F&gt;<sp/></highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacetbbx_1ad0d9b071e205b3fc12cdd06147eb7d84" kindref="member">parallel_for</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>lo,<sp/></highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>hi,<sp/>F<sp/>f)<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">for</highlight>
+        <highlight class="normal"><sp/>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>i<sp/>=<sp/>lo;<sp/>i<sp/>&lt;<sp/>hi;<sp/>++i)<sp/>f(i);<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="25">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="26">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="28" refid="struct_cfg" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_cfg" kindref="compound">Cfg</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="29" refid="struct_cfg_1adda62bd2dbcb4d5ae3d60cbac7757b5a" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_cfg_1adda62bd2dbcb4d5ae3d60cbac7757b5a" kindref="member">outer</ref><sp/>=<sp/>2;<sp/></highlight>
+      </codeline>
+      <codeline lineno="31" refid="struct_cfg_1af26df9120d51353f3b51f47e0f9dcc4d" refkind="member">
+        <highlight class="normal"><sp/><sp/><ref refid="struct_cfg" kindref="compound">Cfg</ref><sp/>&amp;<ref refid="struct_cfg_1af26df9120d51353f3b51f47e0f9dcc4d" kindref="member">pattern</ref>(std::initializer_list&lt;int&gt;<sp/>ids)<sp/>{<sp/>(void)ids;<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>*</highlight>
+        <highlight class="keyword">this</highlight>
+        <highlight class="normal">;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="33" refid="struct_cfg_1a9b763b7e94468e45b44c2d0d06d2ea9e" refkind="member">
+        <highlight class="normal"><sp/><sp/><ref refid="struct_cfg" kindref="compound">Cfg</ref><sp/>&amp;<ref refid="struct_cfg_1a9b763b7e94468e45b44c2d0d06d2ea9e" kindref="member">tier</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>t)<sp/>{<sp/><ref refid="struct_cfg_1adda62bd2dbcb4d5ae3d60cbac7757b5a" kindref="member">outer</ref><sp/>=<sp/>t;<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>*</highlight>
+        <highlight class="keyword">this</highlight>
+        <highlight class="normal">;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="35" refid="struct_cfg_1aacd90cce484ac20150cb95e0020f77e7" refkind="member">
+        <highlight class="normal"><sp/><sp/><ref refid="struct_cfg" kindref="compound">Cfg</ref><sp/>&amp;<ref refid="struct_cfg_1aacd90cce484ac20150cb95e0020f77e7" kindref="member">threads</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>n)<sp/>{<sp/><ref refid="struct_cfg_1adda62bd2dbcb4d5ae3d60cbac7757b5a" kindref="member">outer</ref><sp/>+=<sp/>n;<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>*</highlight>
+        <highlight class="keyword">this</highlight>
+        <highlight class="normal">;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="36">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="37">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="39" refid="namespacemixed" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespacemixed" kindref="compound">mixed</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="41" refid="namespacemixed_1a8ca911a9c9897657cc0bb7ae245170a1" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacemixed_1a8ca911a9c9897657cc0bb7ae245170a1" kindref="member">print_row</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>v)<sp/>{<sp/>(void)v;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="43" refid="namespacemixed_1abab22aeb25eb77c1909b2510e700bff4" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacemixed_1abab22aeb25eb77c1909b2510e700bff4" kindref="member">body</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>i)<sp/>{<sp/>(void)i;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="45" refid="namespacemixed_1a32af0d76aae156cdf90d98b18ac84477" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacemixed_1a32af0d76aae156cdf90d98b18ac84477" kindref="member">total</ref>()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>0;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="47" refid="namespacemixed_1a9cfe8cea98ba6f6c2176d41334173f43" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacemixed_1a9cfe8cea98ba6f6c2176d41334173f43" kindref="member">use</ref>(<ref refid="struct_cfg" kindref="compound">Cfg</ref><sp/>&amp;cfg)<sp/>{<sp/>(void)cfg;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="49" refid="namespacemixed_1a697b6e2a8aa66249c2444abadb0805c5" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacemixed_1a697b6e2a8aa66249c2444abadb0805c5" kindref="member">run</ref>(<ref refid="struct_cfg" kindref="compound">Cfg</ref><sp/>&amp;cfg)<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="50">
+        <highlight class="normal"><sp/><sp/><ref refid="namespacetbbx_1ad0d9b071e205b3fc12cdd06147eb7d84" kindref="member">tbbx::parallel_for</ref>(0,<sp/>cfg.<ref refid="struct_cfg_1adda62bd2dbcb4d5ae3d60cbac7757b5a" kindref="member">outer</ref>,<sp/>[&amp;](</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>i)<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="51">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordflow">if</highlight>
+        <highlight class="normal"><sp/>(i<sp/>&gt;<sp/>0)<sp/>{<sp/><ref refid="namespacemixed_1a8ca911a9c9897657cc0bb7ae245170a1" kindref="member">print_row</ref>(i);<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="52">
+        <highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="namespacemixed_1a8ca911a9c9897657cc0bb7ae245170a1" kindref="member">print_row</ref>(i<sp/>+<sp/>1);</highlight>
+      </codeline>
+      <codeline lineno="53">
+        <highlight class="normal"><sp/><sp/>});</highlight>
+      </codeline>
+      <codeline lineno="54">
+        <highlight class="normal"><sp/><sp/>cfg.<ref refid="struct_cfg_1a9b763b7e94468e45b44c2d0d06d2ea9e" kindref="member">tier</ref>(3).<ref refid="struct_cfg_1aacd90cce484ac20150cb95e0020f77e7" kindref="member">threads</ref>(4);</highlight>
+      </codeline>
+      <codeline lineno="55">
+        <highlight class="normal"><sp/><sp/><ref refid="namespacemixed_1a9cfe8cea98ba6f6c2176d41334173f43" kindref="member">use</ref>(cfg.<ref refid="struct_cfg_1af26df9120d51353f3b51f47e0f9dcc4d" kindref="member">pattern</ref>({1,<sp/>2}).<ref refid="struct_cfg_1a9b763b7e94468e45b44c2d0d06d2ea9e" kindref="member">tier</ref>(3).<ref refid="struct_cfg_1aacd90cce484ac20150cb95e0020f77e7" kindref="member">threads</ref>(4));</highlight>
+      </codeline>
+      <codeline lineno="56">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="58" refid="namespacemixed_1addaaceb7d9c21772bc191e79654a34fb" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacemixed_1addaaceb7d9c21772bc191e79654a34fb" kindref="member">documented</ref>()<sp/>{<sp/><ref refid="namespacemixed_1a8ca911a9c9897657cc0bb7ae245170a1" kindref="member">print_row</ref>(1);<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="59">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>undocumented_after()<sp/>{<sp/><ref refid="namespacemixed_1a8ca911a9c9897657cc0bb7ae245170a1" kindref="member">print_row</ref>(2);<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="60">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="61">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="63" refid="struct_box" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_box" kindref="compound">Box</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="65" refid="struct_box_1af458ed0e9b9a649343ba00f4c23f8416" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_box_1af458ed0e9b9a649343ba00f4c23f8416" kindref="member">size</ref>()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>1;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="67" refid="struct_box_1aa27edb5524a77defae397e68596411a2" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_box_1aa27edb5524a77defae397e68596411a2" kindref="member">twice</ref>()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>2<sp/>*<sp/><ref refid="struct_box_1af458ed0e9b9a649343ba00f4c23f8416" kindref="member">size</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="68">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>thrice()</highlight>
+        <highlight class="keyword"><sp/>const<sp/></highlight>
+        <highlight class="normal">{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>3<sp/>*<sp/><ref refid="struct_box_1af458ed0e9b9a649343ba00f4c23f8416" kindref="member">size</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="69">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="70">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="72" refid="namespacecolor" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespacecolor" kindref="compound">color</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="74" refid="namespacecolor_1a45301ddd48ddc76b6f8cfbc401ce17f5" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacecolor_1a45301ddd48ddc76b6f8cfbc401ce17f5" kindref="member">ERROR</ref>()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>1;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="76" refid="namespacecolor_1aeb6896510b46faca9f53f0bc69d2bc5a" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacecolor_1aeb6896510b46faca9f53f0bc69d2bc5a" kindref="member">SUCCESS</ref>()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>2;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="78" refid="namespacecolor_1a83f0e0cf5615808de2ea76f542feee80" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="namespacecolor_1a83f0e0cf5615808de2ea76f542feee80" kindref="member">INFO</ref>()<sp/>{<sp/></highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>3;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="79">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="80">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="82" refid="namespaceopt" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespaceopt" kindref="compound">opt</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="84" refid="namespaceopt_1a8f3f5bdfc9488ec0b5eb727623b42eae" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="namespaceopt_1a8f3f5bdfc9488ec0b5eb727623b42eae" kindref="member">register_all</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="86" refid="namespaceopt_1_1gui" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespaceopt_1_1gui" kindref="compound">gui</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="88" refid="classopt_1_1gui_1_1_panel" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">class<sp/></highlight>
+        <highlight class="normal">Panel<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="89">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">public</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="90">
+        <highlight class="normal"><sp/><sp/>Panel();</highlight>
+      </codeline>
+      <codeline lineno="91">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>setup();</highlight>
+      </codeline>
+      <codeline lineno="92">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">private</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="93">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>x_;</highlight>
+      </codeline>
+      <codeline lineno="94">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="95">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="96">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="97">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="99" refid="908__code__scope__tracking_8cpp_1af986d622f4b89078414e733424dd79e5" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1af986d622f4b89078414e733424dd79e5" kindref="member">between</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="100">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="101">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespaceopt" kindref="compound">opt</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="102">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespaceopt_1_1gui" kindref="compound">gui</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="103">
+        <highlight class="normal">Panel::Panel()<sp/>:<sp/>x_(0)<sp/>{<sp/>setup();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="104">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>Panel::setup()<sp/>{<sp/><ref refid="namespaceopt_1a8f3f5bdfc9488ec0b5eb727623b42eae" kindref="member">register_all</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="105">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="106">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="107">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="109" refid="class_keeper" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">template</highlight>
+        <highlight class="normal"><sp/>&lt;</highlight>
+        <highlight class="keyword">class</highlight>
+        <highlight class="normal"><sp/>T&gt;<sp/></highlight>
+        <highlight class="keyword">class<sp/></highlight>
+        <highlight class="normal"><ref refid="class_keeper_1a75d49fd0b12a8ed30287dc5af3f0e834" kindref="member">Keeper</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="110">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">public</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="112">
+        <highlight class="normal"><sp/><sp/><ref refid="class_keeper_1a75d49fd0b12a8ed30287dc5af3f0e834" kindref="member">Keeper</ref>();</highlight>
+      </codeline>
+      <codeline lineno="114" refid="class_keeper_1a5395ff9718b6d3cadf30f542821ef0b3" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="class_keeper_1a5395ff9718b6d3cadf30f542821ef0b3" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="115">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">private</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="116">
+        <highlight class="normal"><sp/><sp/>T<sp/>v_;</highlight>
+      </codeline>
+      <codeline lineno="117">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="118" refid="class_keeper_1a75d49fd0b12a8ed30287dc5af3f0e834" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">template</highlight>
+        <highlight class="normal"><sp/>&lt;</highlight>
+        <highlight class="keyword">class</highlight>
+        <highlight class="normal"><sp/>T&gt;<sp/><ref refid="class_keeper_1a75d49fd0b12a8ed30287dc5af3f0e834" kindref="member">Keeper&lt;T&gt;::Keeper</ref>()<sp/>:<sp/>v_()<sp/>{<sp/><ref refid="class_keeper_1a5395ff9718b6d3cadf30f542821ef0b3" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="119">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="120">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal"><ref refid="namespaceopt" kindref="compound">opt</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="122" refid="classopt_1_1_dialog" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">class<sp/></highlight>
+        <highlight class="normal"><ref refid="classopt_1_1_dialog_1a5a0ca68f255a5e11ccbd442ee45ce21c" kindref="member">Dialog</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="123">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">public</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="125">
+        <highlight class="normal"><sp/><sp/><ref refid="classopt_1_1_dialog_1a5a0ca68f255a5e11ccbd442ee45ce21c" kindref="member">Dialog</ref>();</highlight>
+      </codeline>
+      <codeline lineno="127" refid="classopt_1_1_dialog_1a20d3d8cd0d2c3c8d42efb16e8fec0a92" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="classopt_1_1_dialog_1a20d3d8cd0d2c3c8d42efb16e8fec0a92" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="128">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">private</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="129">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>y_;</highlight>
+      </codeline>
+      <codeline lineno="130">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="131" refid="classopt_1_1_dialog_1a5a0ca68f255a5e11ccbd442ee45ce21c" refkind="member">
+        <highlight class="normal"><ref refid="classopt_1_1_dialog_1a5a0ca68f255a5e11ccbd442ee45ce21c" kindref="member">opt::Dialog::Dialog</ref>()<sp/>:<sp/>y_(0)<sp/>{<sp/><ref refid="classopt_1_1_dialog_1a20d3d8cd0d2c3c8d42efb16e8fec0a92" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="132">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="133">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="135" refid="908__code__scope__tracking_8cpp_1a29cdc1217c1892235e28fdefd2dd0949" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_cfg" kindref="compound">Cfg</ref><sp/><ref refid="908__code__scope__tracking_8cpp_1a29cdc1217c1892235e28fdefd2dd0949" kindref="member">defaults</ref>;</highlight>
+      </codeline>
+      <codeline lineno="137" refid="908__code__scope__tracking_8cpp_1aebffc61e5e2695005fef15104d4ef8be" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1aebffc61e5e2695005fef15104d4ef8be" kindref="member">tune</ref>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>n<sp/>=<sp/><ref refid="908__code__scope__tracking_8cpp_1a29cdc1217c1892235e28fdefd2dd0949" kindref="member">defaults</ref>.<ref refid="struct_cfg_1adda62bd2dbcb4d5ae3d60cbac7757b5a" kindref="member">outer</ref>,<sp/><ref refid="struct_cfg" kindref="compound">Cfg</ref><sp/>c<sp/>=<sp/>{})<sp/>{<sp/>(void)c;<sp/><ref refid="908__code__scope__tracking_8cpp_1a22905536c07669d26a089c26e5e763a7" kindref="member">print_row</ref>(n);<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="138">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="140" refid="struct_stats" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_stats" kindref="compound">Stats</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="141" refid="struct_stats_1a1d1cf6a16bd377e921d0afe01b64ddf1" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_stats_1a1d1cf6a16bd377e921d0afe01b64ddf1" kindref="member">n</ref><sp/>=<sp/>0;<sp/><sp/><sp/></highlight>
+      </codeline>
+      <codeline lineno="142" refid="struct_stats_1a863fee2104061434f3d0dc9a0329f429" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_stats_1a863fee2104061434f3d0dc9a0329f429" kindref="member">min</ref><sp/>=<sp/>0;<sp/></highlight>
+      </codeline>
+      <codeline lineno="143">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="144">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="145">
+        <highlight class="normal"/>
+        <highlight class="keyword">template</highlight>
+        <highlight class="normal"><sp/>&lt;</highlight>
+        <highlight class="keyword">class</highlight>
+        <highlight class="normal"><sp/>Body&gt;</highlight>
+      </codeline>
+      <codeline lineno="146">
+        <highlight class="normal"/>
+        <highlight class="keyword">static</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>each(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>n,<sp/></highlight>
+        <highlight class="keyword">const</highlight>
+        <highlight class="normal"><sp/>Body<sp/>&amp;body)<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="147">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>total<sp/>=<sp/>0;</highlight>
+      </codeline>
+      <codeline lineno="148">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordflow">for</highlight>
+        <highlight class="normal"><sp/>(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>i<sp/>=<sp/>0;<sp/>i<sp/>&lt;<sp/>n;<sp/>++i)<sp/>{<sp/>body(i);<sp/>total++;<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="149">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>total;</highlight>
+      </codeline>
+      <codeline lineno="150">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="151">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="152">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>checks(</highlight>
+        <highlight class="keywordtype">bool</highlight>
+        <highlight class="normal"><sp/>pass,<sp/><ref refid="struct_stats" kindref="compound">Stats</ref><sp/>&amp;s,<sp/></highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>v)<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="153">
+        <highlight class="normal"><sp/><sp/>INFO(v);<sp/></highlight>
+        <highlight class="comment">//<sp/>a<sp/>test<sp/>framework's<sp/>macro,<sp/>from<sp/>a<sp/>header<sp/>that<sp/>is<sp/>not<sp/>an<sp/>input</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="154">
+        <highlight class="normal"><sp/><sp/>s.<ref refid="struct_stats_1a863fee2104061434f3d0dc9a0329f429" kindref="member">min</ref><sp/>=<sp/>s.<ref refid="struct_stats_1a1d1cf6a16bd377e921d0afe01b64ddf1" kindref="member">n</ref><sp/>==<sp/>0<sp/>?<sp/>std::max(v,<sp/>0)<sp/>:<sp/>std::min(s.<ref refid="struct_stats_1a863fee2104061434f3d0dc9a0329f429" kindref="member">min</ref>,<sp/>v);</highlight>
+      </codeline>
+      <codeline lineno="155">
+        <highlight class="normal"><sp/><sp/>s.<ref refid="struct_stats_1a1d1cf6a16bd377e921d0afe01b64ddf1" kindref="member">n</ref>++;</highlight>
+      </codeline>
+      <codeline lineno="156">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordflow">return</highlight>
+        <highlight class="normal"><sp/>pass<sp/>?<sp/><ref refid="namespacecolor_1aeb6896510b46faca9f53f0bc69d2bc5a" kindref="member">color::SUCCESS</ref>()<sp/>:<sp/><ref refid="namespacecolor_1a45301ddd48ddc76b6f8cfbc401ce17f5" kindref="member">color::ERROR</ref>();</highlight>
+      </codeline>
+      <codeline lineno="157">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="158">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="160" refid="class_box2" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">template</highlight>
+        <highlight class="normal"><sp/>&lt;</highlight>
+        <highlight class="keyword">class</highlight>
+        <highlight class="normal"><sp/>T&gt;<sp/></highlight>
+        <highlight class="keyword">class<sp/></highlight>
+        <highlight class="normal">Box2<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="161">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">public</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="162">
+        <highlight class="normal"><sp/><sp/>Box2();</highlight>
+      </codeline>
+      <codeline lineno="164" refid="class_box2_1a0c583a55d5d7b39ef81afe271f5a512d" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="class_box2_1a0c583a55d5d7b39ef81afe271f5a512d" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="165">
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keyword">private</highlight>
+        <highlight class="normal">:</highlight>
+      </codeline>
+      <codeline lineno="166">
+        <highlight class="normal"><sp/><sp/>T<sp/>v_;</highlight>
+      </codeline>
+      <codeline lineno="167">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="168" refid="namespaceanonymous__namespace_02908__code__scope__tracking_8cpp_03" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="169">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="171" refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gizmo" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">Gizmo<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="172">
+        <highlight class="normal"><sp/><sp/>Gizmo();</highlight>
+      </codeline>
+      <codeline lineno="173" refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gizmo_1aa382c20e0d1f006fdfb5393d784dd714" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gizmo_1aa382c20e0d1f006fdfb5393d784dd714" kindref="member">z</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="174">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="175">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="177" refid="908__code__scope__tracking_8cpp_1a873dd91783f9efb4a590aded1f70d6b0" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1a873dd91783f9efb4a590aded1f70d6b0" kindref="member">tick</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="179" refid="struct_ticker" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_ticker" kindref="compound">Ticker</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="181">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_ticker_1a25f39fbba30ad31e61a4f0e3baf86ba6" kindref="member">tick</ref>();</highlight>
+      </codeline>
+      <codeline lineno="183" refid="struct_ticker_1a03a1a3e33fab412d6bcd17e18b5fc6c1" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_ticker_1a03a1a3e33fab412d6bcd17e18b5fc6c1" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="184">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="186" refid="struct_ticker_1a25f39fbba30ad31e61a4f0e3baf86ba6" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_ticker_1a25f39fbba30ad31e61a4f0e3baf86ba6" kindref="member">Ticker::tick</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="187">
+        <highlight class="normal"/>
+        <highlight class="keyword">template</highlight>
+        <highlight class="normal"><sp/>&lt;</highlight>
+        <highlight class="keyword">class</highlight>
+        <highlight class="normal"><sp/>T&gt;<sp/>Box2&lt;T&gt;::Box2()<sp/>:<sp/>v_()<sp/>{<sp/><ref refid="class_box2_1a0c583a55d5d7b39ef81afe271f5a512d" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="188">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="189">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="190">
+        <highlight class="normal">Gizmo::Gizmo()<sp/>:<sp/>z(0)<sp/>{<sp/><ref refid="908__code__scope__tracking_8cpp_1a873dd91783f9efb4a590aded1f70d6b0" kindref="member">tick</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="191">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="192">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="193">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal">sp<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="195" refid="structsp_1_1_sensor" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">Sensor<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="196">
+        <highlight class="normal"><sp/><sp/>Sensor();</highlight>
+      </codeline>
+      <codeline lineno="198" refid="structsp_1_1_sensor_1a8fb105245191961d199e472e74d5595d" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="structsp_1_1_sensor_1a8fb105245191961d199e472e74d5595d" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="199" refid="structsp_1_1_sensor_1ace9d57f322bb9f78c7f7def1e5cd7f8d" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="structsp_1_1_sensor_1ace9d57f322bb9f78c7f7def1e5cd7f8d" kindref="member">s</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="200">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="202" refid="structsp_1_1_probe" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="structsp_1_1_probe" kindref="compound">Probe</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="204">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="structsp_1_1_probe_1abba137fb0a60e2664245633a547a6046" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="205">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="207" refid="structsp_1_1_probe_1abba137fb0a60e2664245633a547a6046" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="structsp_1_1_probe_1abba137fb0a60e2664245633a547a6046" kindref="member">Probe::reset</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="208">
+        <highlight class="normal">sp::Sensor::Sensor()<sp/>:<sp/>s(0)<sp/>{<sp/><ref refid="structsp_1_1_sensor_1a8fb105245191961d199e472e74d5595d" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="209">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="210">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="211">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal">outer<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="212">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal">inner<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="214" refid="structouter_1_1inner_1_1_part" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">Part<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="215">
+        <highlight class="normal"><sp/><sp/>Part();</highlight>
+      </codeline>
+      <codeline lineno="217" refid="structouter_1_1inner_1_1_part_1a6b8ba03d0fd9e12d3b6e91c7a0344536" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="structouter_1_1inner_1_1_part_1a6b8ba03d0fd9e12d3b6e91c7a0344536" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="218" refid="structouter_1_1inner_1_1_part_1af5b5b28ab34fc5308a58e768e44961af" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="structouter_1_1inner_1_1_part_1af5b5b28ab34fc5308a58e768e44961af" kindref="member">q</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="219">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="220">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="221">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="223" refid="908__code__scope__tracking_8cpp_1a172df06404ec241cee5281536db603a7" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1a172df06404ec241cee5281536db603a7" kindref="member">settle</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="224">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal">outer<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="225">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal">inner<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="226">
+        <highlight class="normal">inner::Part::Part()<sp/>:<sp/>q(0)<sp/>{<sp/><ref refid="structouter_1_1inner_1_1_part_1a6b8ba03d0fd9e12d3b6e91c7a0344536" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="227">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="228">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="229">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="230">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="231">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="233" refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1a40ba071c42570debefcf68527c55a209" kindref="member">Gadget</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="235">
+        <highlight class="normal"><sp/><sp/><ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1a40ba071c42570debefcf68527c55a209" kindref="member">Gadget</ref>();</highlight>
+      </codeline>
+      <codeline lineno="237" refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1af6b400f3f1696f208a2b1547f94daf99" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1af6b400f3f1696f208a2b1547f94daf99" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="238" refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1ac9b221c83cf50c1d39f07200ce459432" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1ac9b221c83cf50c1d39f07200ce459432" kindref="member">g</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="239">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="240" refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1a40ba071c42570debefcf68527c55a209" refkind="member">
+        <highlight class="normal"><ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1a40ba071c42570debefcf68527c55a209" kindref="member">Gadget::Gadget</ref>()<sp/>:<sp/><ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1ac9b221c83cf50c1d39f07200ce459432" kindref="member">g</ref>(1)<sp/>{<sp/><ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_gadget_1af6b400f3f1696f208a2b1547f94daf99" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="241">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="242">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="243">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>after<sp/>the<sp/>documented<sp/>constructor<sp/>of<sp/>a<sp/>class<sp/>in<sp/>an<sp/>anonymous<sp/>namespace<sp/>and<sp/>after<sp/>a<sp/>nested<sp/>namespace<sp/>definition,</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="244">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>scopeName<sp/>keeps<sp/>part<sp/>of<sp/>their<sp/>scopes<sp/>at<sp/>file<sp/>scope<sp/>(U4379),<sp/>so<sp/>Tool's<sp/>declaration<sp/>of<sp/>reset<sp/>links<sp/>the<sp/>global<sp/>one</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="246" refid="struct_tool" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">Tool<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="247">
+        <highlight class="normal"><sp/><sp/>Tool();</highlight>
+      </codeline>
+      <codeline lineno="249">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1ad20897c5c8bd47f5d4005989bead0e55" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="250" refid="struct_tool_1a2637db8acfdfb1dbdc59ab823114cd7a" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_tool_1a2637db8acfdfb1dbdc59ab823114cd7a" kindref="member">t</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="251">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="253" refid="struct_tool_1aa75acde8263345da3b5b039d184c54f2" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_tool_1aa75acde8263345da3b5b039d184c54f2" kindref="member">Tool::reset</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="254">
+        <highlight class="normal">Tool::Tool()<sp/>:<sp/>t(0)<sp/>{<sp/><ref refid="struct_tool_1aa75acde8263345da3b5b039d184c54f2" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="255">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal">app::core<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="257" refid="structapp_1_1core_1_1_engine" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="structapp_1_1core_1_1_engine" kindref="compound">Engine</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="259">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="structapp_1_1core_1_1_engine_1a48cdf2ef7f9067b107af8b9dbfcf3d14" kindref="member">run</ref>();</highlight>
+      </codeline>
+      <codeline lineno="260">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="262" refid="structapp_1_1core_1_1_engine_1a48cdf2ef7f9067b107af8b9dbfcf3d14" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="structapp_1_1core_1_1_engine_1a48cdf2ef7f9067b107af8b9dbfcf3d14" kindref="member">Engine::run</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="263">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="265" refid="struct_pump" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">Pump<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="266">
+        <highlight class="normal"><sp/><sp/>Pump();</highlight>
+      </codeline>
+      <codeline lineno="268">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1ad20897c5c8bd47f5d4005989bead0e55" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="269" refid="struct_pump_1ab3e540468c4ce1919079fac0b9b6403d" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_pump_1ab3e540468c4ce1919079fac0b9b6403d" kindref="member">p</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="270">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="272" refid="struct_pump_1a0e15161b1866d55cb092b187c6a3983b" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_pump_1a0e15161b1866d55cb092b187c6a3983b" kindref="member">Pump::reset</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="273">
+        <highlight class="normal">Pump::Pump()<sp/>:<sp/>p(0)<sp/>{<sp/><ref refid="struct_pump_1a0e15161b1866d55cb092b187c6a3983b" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="274">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="276" refid="struct_setting" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_setting_1aaba50d0cf1ccb3297726dcd7745c0ecd" kindref="member">Setting</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="278">
+        <highlight class="normal"><sp/><sp/><ref refid="struct_setting_1aaba50d0cf1ccb3297726dcd7745c0ecd" kindref="member">Setting</ref>();</highlight>
+      </codeline>
+      <codeline lineno="280" refid="struct_setting_1a6932b6869fe20f8842b14cb4308551dd" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_setting_1a6932b6869fe20f8842b14cb4308551dd" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="281" refid="struct_setting_1afadeb24eaeffb156a957b8cac3ab53c9" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_setting_1afadeb24eaeffb156a957b8cac3ab53c9" kindref="member">v</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="282">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="283">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#ifdef<sp/>_WIN32</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="284">
+        <highlight class="normal"/>
+        <highlight class="keyword">static</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>init(</highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>*)<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="285">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#else</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="286">
+        <highlight class="normal"/>
+        <highlight class="keyword">static</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>init(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal">)<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="287">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#endif</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="288">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="289" refid="struct_setting_1aaba50d0cf1ccb3297726dcd7745c0ecd" refkind="member">
+        <highlight class="normal"><ref refid="struct_setting_1aaba50d0cf1ccb3297726dcd7745c0ecd" kindref="member">Setting::Setting</ref>()<sp/>:<sp/><ref refid="struct_setting_1afadeb24eaeffb156a957b8cac3ab53c9" kindref="member">v</ref>(0)<sp/>{<sp/><ref refid="struct_setting_1a6932b6869fe20f8842b14cb4308551dd" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="290">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="292" refid="struct_pair" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">template</highlight>
+        <highlight class="normal"><sp/>&lt;</highlight>
+        <highlight class="keyword">class</highlight>
+        <highlight class="normal"><sp/>T&gt;<sp/></highlight>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_pair_1aa0ce004da20e8526fd0e1de3266674be" kindref="member">Pair</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="294">
+        <highlight class="normal"><sp/><sp/><ref refid="struct_pair_1aa0ce004da20e8526fd0e1de3266674be" kindref="member">Pair</ref>();</highlight>
+      </codeline>
+      <codeline lineno="296" refid="struct_pair_1a22e9ef93e05c219fd234069bd4fcbd5d" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_pair_1a22e9ef93e05c219fd234069bd4fcbd5d" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="297" refid="struct_pair_1a4fb57e3c8941bb89b370d999c794a6ae" refkind="member">
+        <highlight class="normal"><sp/><sp/>T<sp/><ref refid="struct_pair_1a4fb57e3c8941bb89b370d999c794a6ae" kindref="member">v</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="298">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="299">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#ifdef<sp/>_WIN32</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="300">
+        <highlight class="normal"/>
+        <highlight class="keyword">static</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>start(</highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>*)<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="301">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#else</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="302">
+        <highlight class="normal"/>
+        <highlight class="keyword">static</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/>start(</highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal">)<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="303">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#endif</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="304">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="305" refid="struct_pair_1aa0ce004da20e8526fd0e1de3266674be" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">template</highlight>
+        <highlight class="normal"><sp/>&lt;</highlight>
+        <highlight class="keyword">class</highlight>
+        <highlight class="normal"><sp/>T&gt;<sp/><ref refid="struct_pair_1aa0ce004da20e8526fd0e1de3266674be" kindref="member">Pair&lt;T&gt;::Pair</ref>()<sp/>:<sp/><ref refid="struct_pair_1a4fb57e3c8941bb89b370d999c794a6ae" kindref="member">v</ref>()<sp/>{<sp/><ref refid="struct_pair_1a22e9ef93e05c219fd234069bd4fcbd5d" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="306">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="307">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="308">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="310" refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_widget" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">Widget<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="311">
+        <highlight class="normal"><sp/><sp/>Widget();</highlight>
+      </codeline>
+      <codeline lineno="312" refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_widget_1a0d7a53af8f2de324067497574b324de4" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_widget_1a0d7a53af8f2de324067497574b324de4" kindref="member">w</ref>;<sp/></highlight>
+      </codeline>
+      <codeline lineno="313">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="314">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="316" refid="struct_tools" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_tools" kindref="compound">Tools</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="318" refid="struct_tools_1a03677c7bb749301cc46fc92cc268e8b2" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_tools_1a03677c7bb749301cc46fc92cc268e8b2" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="320" refid="struct_tools_1a090221141c71f6eeaadb9b6d4f96a4db" refkind="member">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_tools_1a090221141c71f6eeaadb9b6d4f96a4db" kindref="member">level</ref><sp/>=<sp/>0;</highlight>
+      </codeline>
+      <codeline lineno="321">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="322">
+        <highlight class="normal">Widget::Widget()<sp/>:<sp/>w(0)<sp/>{<sp/><ref refid="908__code__scope__tracking_8cpp_1ad20897c5c8bd47f5d4005989bead0e55" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="323">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="325" refid="struct_lamp" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_lamp" kindref="compound">Lamp</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="327">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_lamp_1af08e6b0fa83ea2ec50706fb57a0045b1" kindref="member">reset</ref>();</highlight>
+      </codeline>
+      <codeline lineno="328">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="330" refid="struct_lamp_1af08e6b0fa83ea2ec50706fb57a0045b1" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_lamp_1af08e6b0fa83ea2ec50706fb57a0045b1" kindref="member">Lamp::reset</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="331">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#ifdef<sp/>DOXYGEN_SKIPS_THIS</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="332">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace<sp/></highlight>
+        <highlight class="normal">lm<sp/>{</highlight>
+      </codeline>
+      <codeline lineno="333">
+        <highlight class="normal"/>
+        <highlight class="comment">//<sp/>another<sp/>class<sp/>Lamp,<sp/>which<sp/>Doxygen<sp/>does<sp/>not<sp/>know,<sp/>as<sp/>one<sp/>from<sp/>a<sp/>header<sp/>that<sp/>it<sp/>does<sp/>not<sp/>read</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="334">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_lamp" kindref="compound">Lamp</ref><sp/>{<sp/><ref refid="struct_lamp" kindref="compound">Lamp</ref>();<sp/></highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>l;<sp/>};</highlight>
+      </codeline>
+      <codeline lineno="335">
+        <highlight class="normal">Lamp::Lamp()<sp/>:<sp/>l(0)<sp/>{<sp/><ref refid="908__code__scope__tracking_8cpp_1ad20897c5c8bd47f5d4005989bead0e55" kindref="member">reset</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="336">
+        <highlight class="normal">}</highlight>
+      </codeline>
+      <codeline lineno="337">
+        <highlight class="normal"/>
+        <highlight class="preprocessor">#endif</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="338">
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="340" refid="struct_knob" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal"><ref refid="struct_knob" kindref="compound">Knob</ref><sp/>{</highlight>
+      </codeline>
+      <codeline lineno="342">
+        <highlight class="normal">
+          <sp/>
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_knob_1a53f353fbe13dc4eea809f68e06eb3ac7" kindref="member">turn</ref>();</highlight>
+      </codeline>
+      <codeline lineno="343">
+        <highlight class="normal">};</highlight>
+      </codeline>
+      <codeline lineno="345" refid="struct_knob_1a53f353fbe13dc4eea809f68e06eb3ac7" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="struct_knob_1a53f353fbe13dc4eea809f68e06eb3ac7" kindref="member">Knob::turn</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="347" refid="908__code__scope__tracking_8cpp_1a5092f825b5e97bc2b684c5ccd8b17618" refkind="member">
+        <highlight class="normal"/>
+        <highlight class="keyword">inline</highlight>
+        <highlight class="normal">
+          <sp/>
+        </highlight>
+        <highlight class="keywordtype">void</highlight>
+        <highlight class="normal"><sp/><ref refid="908__code__scope__tracking_8cpp_1a5092f825b5e97bc2b684c5ccd8b17618" kindref="member">turn</ref>()<sp/>{}</highlight>
+      </codeline>
+      <codeline lineno="348">
+        <highlight class="normal"/>
+        <highlight class="keyword">namespace</highlight>
+        <highlight class="normal"/>
+      </codeline>
+      <codeline lineno="349">
+        <highlight class="normal">{</highlight>
+      </codeline>
+      <codeline lineno="350" refid="structanonymous__namespace_02908__code__scope__tracking_8cpp_03_1_1_knob" refkind="compound">
+        <highlight class="normal"/>
+        <highlight class="keyword">struct<sp/></highlight>
+        <highlight class="normal">Knob<sp/>{<sp/>Knob();<sp/></highlight>
+        <highlight class="keywordtype">int</highlight>
+        <highlight class="normal"><sp/>k;<sp/>};</highlight>
+      </codeline>
+      <codeline lineno="351">
+        <highlight class="normal">Knob::Knob()<sp/>:<sp/>k(0)<sp/>{<sp/><ref refid="908__code__scope__tracking_8cpp_1a5092f825b5e97bc2b684c5ccd8b17618" kindref="member">turn</ref>();<sp/>}</highlight>
+      </codeline>
+      <codeline lineno="352">
+        <highlight class="normal">}</highlight>
+      </codeline>
+    </programlisting>
+    <location file="908_code_scope_tracking.cpp"/>
+  </compounddef>
+</doxygen>

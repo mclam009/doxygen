@@ -133,6 +133,8 @@ struct codeYY_state
     DString name;
   };
   std::vector<AutoLocal> autoLocals; //!< the local auto variables in scope (see findAutoLocal)
+  std::vector<std::pair<size_t,int>> blockReturns; //!< blocks opened in a member call's arguments (a lambda's
+                                   //   body), with the depth of scopeStack in them: their '}' returns to MemberCall2
   int           anchorCount = 0;
   std::unique_ptr<FileDef> exampleFileDef;
   const FileDef *     sourceFileDef = nullptr;
@@ -262,6 +264,9 @@ static bool skipLanguageSpecificKeyword(yyscan_t yyscanner,const char *kw);
 static int yyread(yyscan_t yyscanner,char *buf,int max_size);
 static void addVariable(yyscan_t yyscanner,DString type,DString name);
 static bool startsWithKeyword(const DString &str,const DString &kw);
+static std::string stripTemplateArguments(const DString &name);
+static bool isConstructorName(const DString &name);
+static const ClassDef *findConstructorClass(yyscan_t yyscanner,const DString &scope);
 static void endCodeFold(yyscan_t yyscanner);
 static void endClassName(yyscan_t yyscanner);
 
@@ -619,7 +624,19 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                             if (yyextra->currentDefinition)
                                               yyextra->currentDefinition=yyextra->currentDefinition->getOuterScope();
                                           }
-                                          BEGIN(Body);
+                                          int nextState = Body;
+                                          while (!yyextra->blockReturns.empty() &&
+                                                 yyextra->blockReturns.back().first>yyextra->scopeStack.size()+1)
+                                          { // a block whose end was not seen here
+                                            yyextra->blockReturns.pop_back();
+                                          }
+                                          if (!yyextra->blockReturns.empty() &&
+                                              yyextra->blockReturns.back().first==yyextra->scopeStack.size()+1)
+                                          { // the end of a block that started in a member call's arguments
+                                            nextState = yyextra->blockReturns.back().second;
+                                            yyextra->blockReturns.pop_back();
+                                          }
+                                          BEGIN(nextState);
                                         }
 <Body,ClassVar>"@end"                   {
                                           DBG_CTX((stderr,"End of objc scope fd=%s\n",qPrint(yyextra->sourceFileDef->name())));
@@ -1514,8 +1531,10 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                             }
                                           }
                                         }
-<Body,FuncCall,BodyVar>"{"              {
-                                          if (YY_START==FuncCall && yyextra->bracketCount>0 && yyextra->searchingForBody &&
+<Body,FuncCall,BodyVar,MemberCall2>"{"  { // a block, also a lambda's body in a call's argument
+                                          int startState = YY_START;
+                                          if ((YY_START==FuncCall || YY_START==MemberCall2) &&
+                                              yyextra->bracketCount>0 && yyextra->searchingForBody &&
                                               yyextra->currentMemberDef && yyextra->currentMemberDef->isFunctionOrSignalSlot())
                                           { // braces inside the parameter list of the function defined here (a default
                                             // argument), not its body; a variable's initializer keeps this rule
@@ -1550,6 +1569,10 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                           }
                                           yyextra->type.clear();
                                           yyextra->name.clear();
+                                          if (startState==MemberCall2)
+                                          { // the member call's argument list goes on after the block
+                                            yyextra->blockReturns.emplace_back(yyextra->scopeStack.size(),MemberCall2);
+                                          }
                                           BEGIN( Body );
                                         }
 <ObjCCall,ObjCMName>"["|"{"       {
@@ -1723,10 +1746,9 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                           {
                                             yyextra->code->codify(yytext);
                                             yyextra->skipInlineInitContext=YY_START;
-                                            // FuncCall comes here only for a default argument (see the rule for '{' in
-                                            // Body), whose nested braces are counted; a member call's brace argument
-                                            // ends at its first '}', as before
-                                            yyextra->curlyCount=YY_START==FuncCall ? 1 : 0;
+                                            // only for a default argument, through the REJECT of the rule for '{' in
+                                            // Body: its nested braces are counted
+                                            yyextra->curlyCount=1;
                                             BEGIN(InlineInit);
                                           }
                                           else
@@ -1834,6 +1856,17 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                             {
                                               yyextra->theVarContext.popScope();
                                             }
+                                            yyextra->name.clear();yyextra->type.clear();
+                                            BEGIN( Body );
+                                          }
+                                          else if (!yyextra->scopeStack.empty() &&
+                                                   (yyextra->scopeStack.top()==INNERBLOCK ||
+                                                    yyextra->scopeStack.top()==SCOPEBLOCK) &&
+                                                   !isConstructorName(yyextra->name))
+                                          { // in a block, a ':' after a call is a conditional operator's, not a
+                                            // constructor's member initializer list: insideBody is not set in the
+                                            // body of an undocumented function (a C::C name is a constructor's where
+                                            // braces left open, such as one per #ifdef branch, put a block on top)
                                             yyextra->name.clear();yyextra->type.clear();
                                             BEGIN( Body );
                                           }
@@ -1970,17 +2003,37 @@ ENDQopt ("const"|"volatile"|"sealed"|"override")({BN}+("const"|"volatile"|"seale
                                         }
 <SkipInits>"{"                          {
                                           yyextra->code->codify(yytext);
+                                          bool bodyStarts = yyextra->searchingForBody; // of the definition on the line of currentMemberDef
                                           if (yyextra->searchingForBody)
                                           {
                                             yyextra->searchingForBody=false;
                                             yyextra->insideBody=true;
                                           }
                                           if (yyextra->insideBody) yyextra->bodyCurlyCount++;
-                                          if (yyextra->name.find("::")!=DString::npos)
+                                          size_t index = yyextra->name.rfind("::");
+                                          if (index!=DString::npos)
                                           {
-                                            DBG_CTX((stderr,"** scope stack push SCOPEBLOCK\n"));
-                                            yyextra->scopeStack.push(SCOPEBLOCK);
-                                            setClassScope(yyscanner,yyextra->realScope);
+                                            const ClassDef *cd = nullptr;
+                                            if (bodyStarts && yyextra->currentMemberDef && yyextra->currentMemberDef->isConstructor())
+                                            { // a documented constructor's body: its class, also one that its name does not find (in an
+                                              // anonymous namespace)
+                                              cd = yyextra->currentMemberDef->getClassDef();
+                                            }
+                                            else
+                                            { // an undocumented constructor: the class of its name (not realScope, which an earlier line's definition set)
+                                              cd = findConstructorClass(yyscanner,DString(stripTemplateArguments(yyextra->name.left(index))));
+                                            }
+                                            if (cd)
+                                            {
+                                              DBG_CTX((stderr,"** scope stack push SCOPEBLOCK\n"));
+                                              yyextra->scopeStack.push(SCOPEBLOCK);
+                                              setClassScope(yyscanner,cd->name());
+                                            }
+                                            else
+                                            { // a constructor of a class that is not found: the scope stays, rather than a stale realScope
+                                              DBG_CTX((stderr,"** scope stack push INNERBLOCK\n"));
+                                              yyextra->scopeStack.push(INNERBLOCK);
+                                            }
                                           }
                                           else
                                           {
@@ -2262,6 +2315,63 @@ static void endClassName(yyscan_t yyscanner)
   }
 }
 
+/*! name without its template arguments and blanks: N::C<T>::C as N::C::C */
+static std::string stripTemplateArguments(const DString &name)
+{
+  std::string n;
+  int depth = 0;
+  for (char c : name.str())
+  {
+    if (c=='<') depth++;
+    else if (c=='>' && depth>0) depth--;
+    else if (depth==0 && c!=' ' && c!='\t') n+=c;
+  }
+  return n;
+}
+
+/*! Is name that of a constructor defined outside its class, such as C::C or N::C<T>::C? */
+static bool isConstructorName(const DString &name)
+{
+  std::string n = stripTemplateArguments(name);
+  size_t i = n.rfind("::");
+  if (i==std::string::npos || i==0) return false;
+  size_t j = n.rfind("::",i-1);
+  std::string cls = j==std::string::npos ? n.substr(0,i) : n.substr(j+2,i-j-2);
+  return !cls.empty() && cls==n.substr(i+2);
+}
+
+/*! The class of a constructor defined outside it as scope::C (scope without template arguments), looked up as C++
+ *  does from the namespace of the code (scopeName): in it, then in each namespace around it. A constructor is defined
+ *  only in a namespace that encloses its class, so a class found outside scopeName, or outside an anonymous namespace
+ *  when the code is in one (an ANONBLOCK on top of the scope stack), is another class of that name: nullptr then.
+ *  With no block open the code is at file scope, whatever scopeName has kept of an earlier class scope (U4379): where
+ *  scopeName finds nothing, the global scope then. */
+static const ClassDef *findConstructorClass(yyscan_t yyscanner,const DString &scope)
+{
+  struct yyguts_t *yyg = (struct yyguts_t*)yyscanner;
+  bool inAnonymousNamespace = !yyextra->scopeStack.empty() && yyextra->scopeStack.top()==ANONBLOCK;
+  std::vector<DString> namespaces{yyextra->scopeName};
+  if (yyextra->scopeStack.empty() && !yyextra->scopeName.empty()) namespaces.emplace_back();
+  for (const DString &ns : namespaces)
+  {
+    DString outer = ns;
+    for (;;)
+    {
+      const ClassDef *cd = yyextra->symbolResolver.resolveClass(Doxygen::globalScope,
+                                                               outer.empty() ? scope : outer+"::"+scope,true);
+      if (cd && (ns.empty() || cd->name().startsWith(ns+"::")) &&
+          (!inAnonymousNamespace || cd->name().find("anonymous_namespace{")!=DString::npos))
+      {
+        return cd;
+      }
+      if (outer.empty()) break;
+      size_t i = outer.rfind("::");
+      outer = i==DString::npos ? DString() : outer.left(i);
+    }
+  }
+  return nullptr;
+}
+
 static void addVariable(yyscan_t yyscanner,DString type,DString name)
 {
   struct yyguts_t *yyg = (struct yyguts_t*)yyscanner;
@@ -2358,6 +2468,20 @@ static void popScope(yyscan_t yyscanner)
     //err("Too many end of scopes found!\n");
   }
   DBG_CTX((stderr,"popScope() result: '%s'\n",qPrint(yyextra->scopeName)));
+}
+
+/*! The class or namespace that the code is in (scopeName), or else the global scope: the context of a name in code
+ *  that has no current definition, such as an undocumented function's body */
+static const Definition *scopeOfCode(yyscan_t yyscanner)
+{
+  struct yyguts_t *yyg = (struct yyguts_t*)yyscanner;
+  if (!yyextra->scopeName.empty())
+  {
+    const Definition *d = getClass(yyextra->scopeName);
+    if (d==nullptr) d = getResolvedNamespace(yyextra->scopeName);
+    if (d) return d;
+  }
+  return Doxygen::globalScope;
 }
 
 static void setCurrentDoc(yyscan_t yyscanner,const DString &anchor)
@@ -3202,16 +3326,23 @@ static void generateClassOrGlobalLink(yyscan_t yyscanner,
       {
         md = setCallContextForVar(yyscanner,scName);
         DBG_CTX((stderr,"setCallContextForVar(%s) md=%p yyextra->currentDefinition=%s\n",qPrint(scName),(void*)md,yyextra->currentDefinition ? qPrint(yyextra->currentDefinition->name()) : "<none>"));
-        if (md && yyextra->currentDefinition)
+        // without a current definition (an undocumented function), an unqualified name is checked from
+        // the class or namespace that the code is in, or the global scope with the file's using directives:
+        // the fallback's candidate is any function or variable of that name
+        const Definition *context = yyextra->currentDefinition;
+        if (context==nullptr && scName.find("::")==DString::npos)
+        {
+          context = scopeOfCode(yyscanner);
+        }
+        if (md && context)
         {
           DBG_CTX((stderr,"%s accessible from %s? %d md->getOuterScope=%s\n",
-              qPrint(md->name()),qPrint(yyextra->currentDefinition->name()),
-              yyextra->symbolResolver.isAccessibleFrom(yyextra->currentDefinition,md),
+              qPrint(md->name()),qPrint(context->name()),
+              yyextra->symbolResolver.isAccessibleFrom(context,md),
               qPrint(md->getOuterScope()->name())));
         }
 
-        if (md && yyextra->currentDefinition &&
-            yyextra->symbolResolver.isAccessibleFrom(yyextra->currentDefinition,md)==-1)
+        if (md && context && yyextra->symbolResolver.isAccessibleFrom(context,md)==-1)
         {
           md=nullptr; // variable not accessible
         }
@@ -4233,6 +4364,7 @@ void CCodeParser::parseCode(OutputCodeList &od,const DString &scopeName,const DS
   yyextra->theCallContext.clear();
   while (!yyextra->scopeStack.empty()) yyextra->scopeStack.pop();
   yyextra->autoLocals.clear();
+  yyextra->blockReturns.clear();
   yyextra->scopeName     = scopeName;
   DBG_CTX((stderr,"parseCCode %s\n",qPrint(scopeName)));
   yyextra->exampleBlock  = options.isExample();
